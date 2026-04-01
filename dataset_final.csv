@@ -1,0 +1,1001 @@
+ID Cliente,ID Transacción,Cantidad,Precio Unitario,Descuento,Total Venta,Fecha Transacción,Categoría,Producto,Comuna,Total Bruto,Monto Descuento,Nivel Venta,Segmento Cuartil
+1102,1,1,20000,0.0,20000,2025-03-11,Deportes,Caminadora,Yungay,20000,0,Baja,Q1 – Ventas bajas
+1179,2,4,30000,0.0,112500,2025-03-30,Salud,Proteína,Sierra Gorda,120000,7500,Alta,Q4 – Ventas altas
+1092,3,3,15000,0.0,45000,2025-02-01,Tecnología,Tablet,Curarrehue,45000,0,Media,Q3 – Ventas medio-altas
+1014,4,2,15000,0.0,30000,2025-03-03,Tecnología,Notebook,Timaukel,30000,0,Media,Q2 – Ventas medio-bajas
+1106,5,1,15000,0.2,12000,2025-03-08,Salud,Mascarillas,Laja,15000,3000,Baja,Q1 – Ventas bajas
+1071,6,5,20000,0.05,95000,2025-02-08,Salud,Alcohol Gel,Pemuco,100000,5000,Alta,Q4 – Ventas altas
+1188,7,4,15000,0.0,60000,2025-03-17,Deportes,Bicicleta,Rinconada,60000,0,Media,Q4 – Ventas altas
+1020,8,2,5000,0.05,9500,2025-03-30,Vestimenta,Camisa,Contulmo,10000,500,Baja,Q1 – Ventas bajas
+1102,9,2,30000,0.0,60000,2025-03-01,Tecnología,Monitor,Nueva Imperial,60000,0,Media,Q4 – Ventas altas
+1121,10,3,15000,0.05,42750,2025-02-04,Tecnología,Audífonos,Llaillay,45000,2250,Media,Q3 – Ventas medio-altas
+1074,11,3,15000,0.05,42750,2025-01-26,Deportes,Pelota Fútbol,Tortel,45000,2250,Media,Q3 – Ventas medio-altas
+1087,12,5,10000,0.05,47500,2025-03-09,Vestimenta,Jeans,Rauco,50000,2500,Media,Q3 – Ventas medio-altas
+1116,13,5,15000,0.05,71250,2025-03-08,Tecnología,Monitor,Papudo,75000,3750,Media,Q4 – Ventas altas
+1099,14,1,10000,0.3,7000,2025-01-09,Salud,Termómetro,Contulmo,10000,3000,Baja,Q1 – Ventas bajas
+1103,15,1,15000,0.15,12750,2025-02-12,Vestimenta,Zapatillas,El Monte,15000,2250,Baja,Q1 – Ventas bajas
+1151,16,5,10000,0.05,47500,2025-02-16,ElectroHogar,Refrigerador,San Ramón,50000,2500,Media,Q3 – Ventas medio-altas
+1130,17,5,15000,0.05,71250,2025-01-15,Vestimenta,Polera,Hijuelas,75000,3750,Media,Q4 – Ventas altas
+1149,18,4,30000,0.05,112500,2025-01-21,ElectroHogar,Hervidor Eléctrico,Lampa,120000,7500,Alta,Q4 – Ventas altas
+1052,19,3,5000,0.0,15000,2025-03-27,Vestimenta,Zapatillas,Castro,15000,0,Baja,Q1 – Ventas bajas
+1001,20,1,30000,0.0,30000,2025-01-06,Tecnología,Tablet,Quilaco,30000,0,Media,Q2 – Ventas medio-bajas
+1087,21,3,15000,0.0,45000,2025-02-17,Tecnología,Monitor,San Javier,45000,0,Media,Q3 – Ventas medio-altas
+1157,22,3,20000,0.05,57000,2025-03-18,Tecnología,Monitor,Navidad,60000,3000,Media,Q3 – Ventas medio-altas
+1037,23,5,20000,0.05,95000,2025-01-26,Salud,Vitaminas,Pucón,100000,5000,Alta,Q4 – Ventas altas
+1129,24,4,15000,0.0,60000,2025-02-21,Salud,Vitaminas,Panguipulli,60000,0,Media,Q4 – Ventas altas
+1191,25,2,20000,0.2,32000,2025-01-15,ElectroHogar,Microondas,Melipeuco,40000,8000,Media,Q2 – Ventas medio-bajas
+1187,26,4,20000,0.2,64000,2025-03-21,ElectroHogar,Refrigerador,Olivar,80000,16000,Media,Q4 – Ventas altas
+1020,27,4,15000,0.1,54000,2025-01-28,Salud,Termómetro,Retiro,60000,6000,Media,Q3 – Ventas medio-altas
+1160,28,3,10000,0.05,28500,2025-01-17,Deportes,Bicicleta,Peralillo,30000,1500,Baja,Q2 – Ventas medio-bajas
+1057,29,4,15000,0.15,51000,2025-02-04,Deportes,Caminadora,Papudo,60000,9000,Media,Q3 – Ventas medio-altas
+1021,30,1,20000,0.0,20000,2025-01-09,Deportes,Mancuernas,Punitaqui,20000,0,Baja,Q1 – Ventas bajas
+1088,31,3,20000,0.1,54000,2025-02-11,Tecnología,Tablet,Lautaro,60000,6000,Media,Q3 – Ventas medio-altas
+1048,32,1,20000,0.0,20000,2025-03-17,Vestimenta,Chaqueta,Quemchi,20000,0,Baja,Q1 – Ventas bajas
+1058,33,2,15000,0.1,27000,2025-03-10,Tecnología,Tablet,Estación Central,30000,3000,Baja,Q2 – Ventas medio-bajas
+1169,34,3,20000,0.0,60000,2025-03-19,Deportes,Bicicleta,Curepto,60000,0,Media,Q4 – Ventas altas
+1187,35,2,10000,0.15,17000,2025-02-03,ElectroHogar,Microondas,María Elena,20000,3000,Baja,Q1 – Ventas bajas
+1014,36,3,15000,0.2,36000,2025-03-10,Deportes,Caminadora,Collipulli,45000,9000,Media,Q2 – Ventas medio-bajas
+1189,37,5,5000,0.0,25000,2025-02-01,Tecnología,Monitor,Yungay,25000,0,Baja,Q2 – Ventas medio-bajas
+1189,38,4,10000,0.05,38000,2025-01-26,Salud,Mascarillas,San Pedro,40000,2000,Media,Q2 – Ventas medio-bajas
+1174,39,5,10000,0.3,35000,2025-01-24,Tecnología,Tablet,Pinto,50000,15000,Media,Q2 – Ventas medio-bajas
+1189,40,2,10000,0.05,19000,2025-01-04,Vestimenta,Chaqueta,Los Álamos,20000,1000,Baja,Q1 – Ventas bajas
+1050,41,4,15000,0.15,51000,2025-02-01,Salud,Proteína,Machalí,60000,9000,Media,Q3 – Ventas medio-altas
+1107,42,3,10000,0.05,28500,2025-01-17,Tecnología,Audífonos,Peumo,30000,1500,Baja,Q2 – Ventas medio-bajas
+1054,43,4,15000,0.0,60000,2025-01-12,Deportes,Bicicleta,Mejillones,60000,0,Media,Q4 – Ventas altas
+1063,44,1,10000,0.0,10000,2025-02-25,Tecnología,Notebook,Vitacura,10000,0,Baja,Q1 – Ventas bajas
+1130,45,4,10000,0.0,40000,2025-03-28,Tecnología,Audífonos,Cerro Navia,40000,0,Media,Q3 – Ventas medio-altas
+1050,46,1,10000,0.1,9000,2025-03-25,Vestimenta,Jeans,Traiguén,10000,1000,Baja,Q1 – Ventas bajas
+1134,47,4,5000,0.0,20000,2025-02-12,Vestimenta,Camisa,Vitacura,20000,0,Baja,Q1 – Ventas bajas
+1020,48,1,15000,0.05,14250,2025-01-07,Salud,Mascarillas,Cerrillos,15000,750,Baja,Q1 – Ventas bajas
+1072,49,2,15000,0.05,28500,2025-03-20,Deportes,Caminadora,Vallenar,30000,1500,Baja,Q2 – Ventas medio-bajas
+1166,50,5,15000,0.05,71250,2025-03-27,Salud,Mascarillas,Llaillay,75000,3750,Media,Q4 – Ventas altas
+1017,51,3,15000,0.15,38250,2025-02-11,Deportes,Mancuernas,La Cisterna,45000,6750,Media,Q3 – Ventas medio-altas
+1131,52,4,10000,0.3,28000,2025-01-21,ElectroHogar,Microondas,Coihueco,40000,12000,Baja,Q2 – Ventas medio-bajas
+1088,53,5,20000,0.05,95000,2025-01-31,Vestimenta,Polera,Cobquecura,100000,5000,Alta,Q4 – Ventas altas
+1059,54,3,15000,0.15,38250,2025-03-06,Vestimenta,Camisa,Camiña,45000,6750,Media,Q3 – Ventas medio-altas
+1013,55,3,15000,0.1,40500,2025-01-31,Tecnología,Monitor,Huasco,45000,4500,Media,Q3 – Ventas medio-altas
+1008,56,1,5000,0.05,4750,2025-03-28,Tecnología,Notebook,Estación Central,5000,250,Baja,Q1 – Ventas bajas
+1089,57,2,10000,0.2,16000,2025-01-17,Deportes,Raqueta,Melipeuco,20000,4000,Baja,Q1 – Ventas bajas
+1052,58,2,10000,0.0,20000,2025-01-09,Vestimenta,Jeans,Pelluhue,20000,0,Baja,Q1 – Ventas bajas
+1129,59,5,10000,0.0,50000,2025-02-18,ElectroHogar,Hervidor Eléctrico,Isla de Maipo,50000,0,Media,Q3 – Ventas medio-altas
+1083,60,2,15000,0.05,25500,2025-01-06,Vestimenta,Camisa,Talca,30000,4500,Baja,Q2 – Ventas medio-bajas
+1091,61,4,15000,0.05,57000,2025-01-29,Vestimenta,Polera,Villa Alegre,60000,3000,Media,Q3 – Ventas medio-altas
+1110,62,2,15000,0.15,25500,2025-02-02,Deportes,Bicicleta,Renca,30000,4500,Baja,Q2 – Ventas medio-bajas
+1187,63,5,20000,0.15,85000,2025-01-15,Vestimenta,Camisa,La Unión,100000,15000,Alta,Q4 – Ventas altas
+1198,64,2,20000,0.0,40000,2025-03-15,Vestimenta,Chaqueta,Pozo Almonte,40000,0,Media,Q3 – Ventas medio-altas
+1171,65,4,20000,0.15,68000,2025-03-12,Vestimenta,Camisa,Valparaíso,80000,12000,Media,Q4 – Ventas altas
+1007,66,1,30000,0.05,28500,2025-01-31,Vestimenta,Jeans,Máfil,30000,1500,Baja,Q2 – Ventas medio-bajas
+1174,67,5,5000,0.05,23750,2025-03-02,Tecnología,Notebook,Pemuco,25000,1250,Baja,Q2 – Ventas medio-bajas
+1034,68,1,10000,0.05,9500,2025-02-14,ElectroHogar,Microondas,Cañete,10000,500,Baja,Q1 – Ventas bajas
+1080,69,1,5000,0.2,4000,2025-03-22,Vestimenta,Zapatillas,Saavedra,5000,1000,Baja,Q1 – Ventas bajas
+1163,70,1,15000,0.0,15000,2025-02-11,ElectroHogar,Lavadora,Graneros,15000,0,Baja,Q1 – Ventas bajas
+1049,71,3,20000,0.05,57000,2025-01-10,ElectroHogar,Refrigerador,Los Muermos,60000,3000,Media,Q3 – Ventas medio-altas
+1103,72,3,10000,0.1,27000,2025-03-21,Tecnología,Tablet,San Felipe,30000,3000,Baja,Q2 – Ventas medio-bajas
+1131,73,1,30000,0.1,27000,2025-03-22,Vestimenta,Jeans,Lebu,30000,3000,Baja,Q2 – Ventas medio-bajas
+1001,74,5,5000,0.1,22500,2025-02-17,Salud,Vitaminas,Perquenco,25000,2500,Baja,Q2 – Ventas medio-bajas
+1133,75,4,30000,0.0,112500,2025-01-04,Tecnología,Tablet,Cerro Navia,120000,7500,Alta,Q4 – Ventas altas
+1053,76,4,10000,0.0,40000,2025-01-29,Salud,Alcohol Gel,Futrono,40000,0,Media,Q3 – Ventas medio-altas
+1105,77,2,10000,0.05,20000,2025-01-26,Vestimenta,Zapatillas,Máfil,20000,0,Baja,Q1 – Ventas bajas
+1003,78,5,15000,0.15,63750,2025-02-20,Salud,Termómetro,Curacautín,75000,11250,Media,Q4 – Ventas altas
+1053,79,3,10000,0.0,30000,2025-02-28,ElectroHogar,Refrigerador,Empedrado,30000,0,Media,Q2 – Ventas medio-bajas
+1190,80,1,10000,0.0,10000,2025-03-24,Salud,Alcohol Gel,Providencia,10000,0,Baja,Q1 – Ventas bajas
+1145,81,2,10000,0.2,16000,2025-02-14,Salud,Mascarillas,Dalcahue,20000,4000,Baja,Q1 – Ventas bajas
+1043,82,4,20000,0.0,80000,2025-02-09,Vestimenta,Chaqueta,Lautaro,80000,0,Alta,Q4 – Ventas altas
+1161,83,3,15000,0.3,31499,2025-03-17,Vestimenta,Jeans,Pichidegua,45000,13501,Media,Q2 – Ventas medio-bajas
+1189,84,3,10000,0.1,27000,2025-03-26,ElectroHogar,Microondas,Collipulli,30000,3000,Baja,Q2 – Ventas medio-bajas
+1013,85,1,15000,0.15,12750,2025-03-25,Salud,Alcohol Gel,O'Higgins,15000,2250,Baja,Q1 – Ventas bajas
+1094,86,4,20000,0.0,80000,2025-01-30,Salud,Mascarillas,Victoria,80000,0,Alta,Q4 – Ventas altas
+1047,87,5,10000,0.0,50000,2025-03-16,Tecnología,Monitor,Maipú,50000,0,Media,Q3 – Ventas medio-altas
+1014,88,3,15000,0.1,40500,2025-01-12,Vestimenta,Zapatillas,Empedrado,45000,4500,Media,Q3 – Ventas medio-altas
+1199,89,1,10000,0.15,8500,2025-01-10,Vestimenta,Chaqueta,Quemchi,10000,1500,Baja,Q1 – Ventas bajas
+1189,90,5,10000,0.1,45000,2025-01-03,Deportes,Pelota Fútbol,Cisnes,50000,5000,Media,Q3 – Ventas medio-altas
+1039,91,4,15000,0.0,60000,2025-03-22,Deportes,Pelota Fútbol,Hijuelas,60000,0,Media,Q4 – Ventas altas
+1081,92,3,10000,0.1,27000,2025-01-16,ElectroHogar,Refrigerador,Independencia,30000,3000,Baja,Q2 – Ventas medio-bajas
+1110,93,5,15000,0.1,67500,2025-01-28,Deportes,Raqueta,Pica,75000,7500,Media,Q4 – Ventas altas
+1052,94,5,20000,0.1,90000,2025-02-24,Vestimenta,Jeans,Requínoa,100000,10000,Alta,Q4 – Ventas altas
+1023,95,5,10000,0.1,45000,2025-03-12,ElectroHogar,Microondas,El Tabo,50000,5000,Media,Q3 – Ventas medio-altas
+1153,96,3,15000,0.15,38250,2025-02-11,Vestimenta,Zapatillas,Cabildo,45000,6750,Media,Q3 – Ventas medio-altas
+1187,97,3,10000,0.05,28500,2025-01-03,Deportes,Caminadora,Torres del Paine,30000,1500,Baja,Q2 – Ventas medio-bajas
+1123,98,2,30000,0.0,60000,2025-01-14,Tecnología,Notebook,Puerto Montt,60000,0,Media,Q4 – Ventas altas
+1040,99,4,15000,0.05,57000,2025-03-29,Deportes,Mancuernas,O'Higgins,60000,3000,Media,Q3 – Ventas medio-altas
+1156,100,1,20000,0.0,20000,2025-02-22,Tecnología,Notebook,Quintero,20000,0,Baja,Q1 – Ventas bajas
+1014,101,5,15000,0.05,71250,2025-03-07,Vestimenta,Zapatillas,Teodoro Schmidt,75000,3750,Media,Q4 – Ventas altas
+1044,102,2,5000,0.05,9500,2025-03-25,Salud,Mascarillas,Isla de Pascua,10000,500,Baja,Q1 – Ventas bajas
+1064,103,1,15000,0.0,15000,2025-01-28,Salud,Mascarillas,Lago Verde,15000,0,Baja,Q1 – Ventas bajas
+1088,104,2,30000,0.0,60000,2025-02-05,Tecnología,Notebook,Codegua,60000,0,Media,Q4 – Ventas altas
+1070,105,3,15000,0.0,45000,2025-03-20,Salud,Termómetro,San Pedro,45000,0,Media,Q3 – Ventas medio-altas
+1008,106,5,20000,0.15,85000,2025-02-21,ElectroHogar,Lavadora,Cauquenes,100000,15000,Alta,Q4 – Ventas altas
+1087,107,1,20000,0.2,16000,2025-01-26,ElectroHogar,Hervidor Eléctrico,Estación Central,20000,4000,Baja,Q1 – Ventas bajas
+1128,108,1,10000,0.0,10000,2025-02-24,Vestimenta,Chaqueta,Santo Domingo,10000,0,Baja,Q1 – Ventas bajas
+1135,109,1,10000,0.2,8000,2025-01-19,Vestimenta,Chaqueta,Estación Central,10000,2000,Baja,Q1 – Ventas bajas
+1062,110,1,15000,0.05,14250,2025-03-12,Tecnología,Audífonos,Lago Ranco,15000,750,Baja,Q1 – Ventas bajas
+1138,111,1,15000,0.0,15000,2025-02-09,Salud,Vitaminas,San Esteban,15000,0,Baja,Q1 – Ventas bajas
+1080,112,2,20000,0.0,40000,2025-03-26,Salud,Mascarillas,Nancagua,40000,0,Media,Q3 – Ventas medio-altas
+1135,113,5,30000,0.05,112500,2025-01-26,Vestimenta,Camisa,Negrete,150000,37500,Alta,Q4 – Ventas altas
+1162,114,3,10000,0.1,27000,2025-01-25,Deportes,Pelota Fútbol,Olivar,30000,3000,Baja,Q2 – Ventas medio-bajas
+1162,115,3,10000,0.1,27000,2025-01-08,Vestimenta,Jeans,San Esteban,30000,3000,Baja,Q2 – Ventas medio-bajas
+1032,116,3,20000,0.0,60000,2025-01-11,Tecnología,Smartphone,San Pedro,60000,0,Media,Q4 – Ventas altas
+1122,117,3,10000,0.0,30000,2025-02-10,Tecnología,Tablet,Linares,30000,0,Media,Q2 – Ventas medio-bajas
+1004,118,2,20000,0.05,38000,2025-01-31,Vestimenta,Jeans,Salamanca,40000,2000,Media,Q2 – Ventas medio-bajas
+1040,119,4,15000,0.0,60000,2025-01-05,Deportes,Caminadora,Freirina,60000,0,Media,Q4 – Ventas altas
+1027,120,5,15000,0.0,75000,2025-03-25,Salud,Proteína,Puchuncaví,75000,0,Media,Q4 – Ventas altas
+1134,121,1,5000,0.0,5000,2025-02-21,Salud,Proteína,San Rafael,5000,0,Baja,Q1 – Ventas bajas
+1071,122,4,15000,0.15,51000,2025-02-22,Salud,Proteína,Mejillones,60000,9000,Media,Q3 – Ventas medio-altas
+1011,123,3,15000,0.2,36000,2025-02-01,Vestimenta,Jeans,Illapel,45000,9000,Media,Q2 – Ventas medio-bajas
+1161,124,4,15000,0.05,57000,2025-01-11,Salud,Vitaminas,La Estrella,60000,3000,Media,Q3 – Ventas medio-altas
+1032,125,5,10000,0.2,40000,2025-01-31,Salud,Proteína,Río Verde,50000,10000,Media,Q3 – Ventas medio-altas
+1047,126,1,20000,0.0,20000,2025-03-13,Vestimenta,Chaqueta,Coltauco,20000,0,Baja,Q1 – Ventas bajas
+1150,127,1,20000,0.05,19000,2025-02-05,Vestimenta,Polera,General Lagos,20000,1000,Baja,Q1 – Ventas bajas
+1061,128,5,10000,0.0,50000,2025-01-05,Salud,Alcohol Gel,Curacautín,50000,0,Media,Q3 – Ventas medio-altas
+1036,129,5,5000,0.05,23750,2025-02-11,Deportes,Raqueta,Talagante,25000,1250,Baja,Q2 – Ventas medio-bajas
+1098,130,3,5000,0.3,10500,2025-01-25,Deportes,Raqueta,Yungay,15000,4500,Baja,Q1 – Ventas bajas
+1171,131,1,15000,0.05,14250,2025-01-26,Salud,Vitaminas,Chile Chico,15000,750,Baja,Q1 – Ventas bajas
+1103,132,4,15000,0.0,60000,2025-03-27,Tecnología,Monitor,San Pedro,60000,0,Media,Q4 – Ventas altas
+1034,133,2,15000,0.05,28500,2025-03-18,Vestimenta,Chaqueta,Coquimbo,30000,1500,Baja,Q2 – Ventas medio-bajas
+1192,134,2,10000,0.0,20000,2025-02-08,Vestimenta,Zapatillas,Pica,20000,0,Baja,Q1 – Ventas bajas
+1100,135,5,10000,0.15,42500,2025-01-14,Deportes,Pelota Fútbol,La Pintana,50000,7500,Media,Q3 – Ventas medio-altas
+1174,136,3,15000,0.05,42750,2025-03-03,Deportes,Bicicleta,Quinta de Tilcoco,45000,2250,Media,Q3 – Ventas medio-altas
+1130,137,2,15000,0.05,28500,2025-01-30,Vestimenta,Jeans,Mulchén,30000,1500,Baja,Q2 – Ventas medio-bajas
+1000,138,1,30000,0.05,28500,2025-01-06,Salud,Mascarillas,Negrete,30000,1500,Baja,Q2 – Ventas medio-bajas
+1004,139,5,10000,0.05,47500,2025-03-21,Salud,Termómetro,Queilén,50000,2500,Media,Q3 – Ventas medio-altas
+1141,140,4,15000,0.05,60000,2025-03-15,Salud,Alcohol Gel,Pelluhue,60000,0,Media,Q4 – Ventas altas
+1102,141,5,15000,0.1,67500,2025-03-26,Salud,Mascarillas,Los Lagos,75000,7500,Media,Q4 – Ventas altas
+1026,142,4,15000,0.0,60000,2025-01-08,Deportes,Raqueta,Peralillo,60000,0,Media,Q4 – Ventas altas
+1136,143,5,20000,0.1,90000,2025-02-08,Tecnología,Audífonos,Quinta Normal,100000,10000,Alta,Q4 – Ventas altas
+1014,144,5,15000,0.15,63750,2025-03-08,Vestimenta,Jeans,Yerbas Buenas,75000,11250,Media,Q4 – Ventas altas
+1089,145,5,30000,0.15,112500,2025-02-11,Deportes,Bicicleta,La Cruz,150000,37500,Alta,Q4 – Ventas altas
+1041,146,4,10000,0.05,38000,2025-01-11,Salud,Alcohol Gel,Puyehue,40000,2000,Media,Q2 – Ventas medio-bajas
+1123,147,4,10000,0.05,38000,2025-02-10,Tecnología,Smartphone,Curacautín,40000,2000,Media,Q2 – Ventas medio-bajas
+1178,148,5,20000,0.0,100000,2025-02-07,Vestimenta,Polera,Providencia,100000,0,Alta,Q4 – Ventas altas
+1062,149,2,15000,0.1,27000,2025-03-03,Tecnología,Audífonos,San Fernando,30000,3000,Baja,Q2 – Ventas medio-bajas
+1095,150,3,10000,0.0,30000,2025-01-31,Salud,Alcohol Gel,Cañete,30000,0,Media,Q2 – Ventas medio-bajas
+1051,151,3,5000,0.05,14250,2025-02-27,Deportes,Bicicleta,Los Álamos,15000,750,Baja,Q1 – Ventas bajas
+1095,152,3,5000,0.0,15000,2025-02-17,ElectroHogar,Aspiradora,Los Sauces,15000,0,Baja,Q1 – Ventas bajas
+1131,153,4,20000,0.0,80000,2025-03-02,ElectroHogar,Hervidor Eléctrico,Puqueldón,80000,0,Alta,Q4 – Ventas altas
+1150,154,4,10000,0.05,38000,2025-02-24,Deportes,Raqueta,Chile Chico,40000,2000,Media,Q2 – Ventas medio-bajas
+1142,155,2,10000,0.0,20000,2025-02-04,Salud,Alcohol Gel,Las Cabras,20000,0,Baja,Q1 – Ventas bajas
+1170,156,3,10000,0.1,27000,2025-01-23,Tecnología,Notebook,Talcahuano,30000,3000,Baja,Q2 – Ventas medio-bajas
+1028,157,3,10000,0.0,30000,2025-02-25,Vestimenta,Chaqueta,San Pedro de Atacama,30000,0,Media,Q2 – Ventas medio-bajas
+1035,158,5,5000,0.0,25000,2025-02-26,Salud,Vitaminas,San Fernando,25000,0,Baja,Q2 – Ventas medio-bajas
+1012,159,4,15000,0.05,57000,2025-03-14,Deportes,Bicicleta,Lago Verde,60000,3000,Media,Q3 – Ventas medio-altas
+1159,160,3,5000,0.0,15000,2025-03-29,ElectroHogar,Lavadora,San Joaquín,15000,0,Baja,Q1 – Ventas bajas
+1070,161,2,20000,0.0,40000,2025-01-24,Vestimenta,Camisa,Concepción,40000,0,Media,Q3 – Ventas medio-altas
+1186,162,2,10000,0.1,18000,2025-03-07,Deportes,Raqueta,Mejillones,20000,2000,Baja,Q1 – Ventas bajas
+1085,163,3,15000,0.0,45000,2025-03-06,Deportes,Mancuernas,San Pedro,45000,0,Media,Q3 – Ventas medio-altas
+1027,164,4,20000,0.15,68000,2025-03-29,Vestimenta,Jeans,Andacollo,80000,12000,Media,Q4 – Ventas altas
+1065,165,2,15000,0.0,30000,2025-01-03,Vestimenta,Zapatillas,Ovalle,30000,0,Media,Q2 – Ventas medio-bajas
+1169,166,5,15000,0.0,75000,2025-02-11,Vestimenta,Polera,Cobquecura,75000,0,Media,Q4 – Ventas altas
+1044,167,2,10000,0.1,18000,2025-01-20,Deportes,Caminadora,Vilcún,20000,2000,Baja,Q1 – Ventas bajas
+1061,168,1,10000,0.0,10000,2025-03-12,Tecnología,Audífonos,Villarrica,10000,0,Baja,Q1 – Ventas bajas
+1184,169,1,15000,0.0,15000,2025-01-24,ElectroHogar,Microondas,Villa Alemana,15000,0,Baja,Q1 – Ventas bajas
+1133,170,4,30000,0.0,112500,2025-01-23,Deportes,Raqueta,San Pedro,120000,7500,Alta,Q4 – Ventas altas
+1027,171,3,15000,0.0,45000,2025-02-23,Tecnología,Audífonos,Loncoche,45000,0,Media,Q3 – Ventas medio-altas
+1027,172,4,15000,0.15,51000,2025-02-09,Salud,Mascarillas,Carahue,60000,9000,Media,Q3 – Ventas medio-altas
+1107,173,4,20000,0.0,80000,2025-03-06,ElectroHogar,Hervidor Eléctrico,Paine,80000,0,Alta,Q4 – Ventas altas
+1043,174,4,15000,0.1,54000,2025-01-04,Tecnología,Monitor,Los Vilos,60000,6000,Media,Q3 – Ventas medio-altas
+1083,175,4,5000,0.05,17000,2025-03-12,Deportes,Bicicleta,Padre Las Casas,20000,3000,Baja,Q1 – Ventas bajas
+1029,176,5,15000,0.05,71250,2025-01-31,ElectroHogar,Aspiradora,Lampa,75000,3750,Media,Q4 – Ventas altas
+1189,177,5,30000,0.2,112500,2025-01-08,Deportes,Caminadora,San Juan de la Costa,150000,37500,Alta,Q4 – Ventas altas
+1074,178,2,10000,0.0,20000,2025-03-24,Vestimenta,Chaqueta,Lumaco,20000,0,Baja,Q1 – Ventas bajas
+1127,179,1,15000,0.2,12000,2025-03-05,Salud,Mascarillas,Juan Fernández,15000,3000,Baja,Q1 – Ventas bajas
+1091,180,4,10000,0.0,40000,2025-01-29,Tecnología,Tablet,San Pedro de Atacama,40000,0,Media,Q3 – Ventas medio-altas
+1189,181,2,15000,0.1,27000,2025-01-27,ElectroHogar,Microondas,El Bosque,30000,3000,Baja,Q2 – Ventas medio-bajas
+1128,182,1,5000,0.05,4750,2025-03-02,Deportes,Raqueta,Santa Bárbara,5000,250,Baja,Q1 – Ventas bajas
+1120,183,3,15000,0.0,45000,2025-03-09,ElectroHogar,Lavadora,Antuco,45000,0,Media,Q3 – Ventas medio-altas
+1026,184,5,20000,0.05,95000,2025-02-05,Salud,Vitaminas,Ercilla,100000,5000,Alta,Q4 – Ventas altas
+1189,185,1,10000,0.1,9000,2025-01-01,Deportes,Pelota Fútbol,Renca,10000,1000,Baja,Q1 – Ventas bajas
+1120,186,3,15000,0.0,45000,2025-01-03,Tecnología,Audífonos,San Pedro,45000,0,Media,Q3 – Ventas medio-altas
+1115,187,1,20000,0.0,20000,2025-03-17,Salud,Vitaminas,Renaico,20000,0,Baja,Q1 – Ventas bajas
+1002,188,5,30000,0.1,112500,2025-01-11,Salud,Proteína,Putaendo,150000,37500,Alta,Q4 – Ventas altas
+1102,189,5,10000,0.1,45000,2025-02-14,ElectroHogar,Hervidor Eléctrico,Cabrero,50000,5000,Media,Q3 – Ventas medio-altas
+1197,190,2,10000,0.2,16000,2025-02-27,Tecnología,Notebook,Coyhaique,20000,4000,Baja,Q1 – Ventas bajas
+1199,191,4,10000,0.1,36000,2025-02-16,Deportes,Bicicleta,Pichidegua,40000,4000,Media,Q2 – Ventas medio-bajas
+1154,192,1,30000,0.2,24000,2025-01-17,Salud,Alcohol Gel,Ñuñoa,30000,6000,Baja,Q2 – Ventas medio-bajas
+1136,193,1,30000,0.1,27000,2025-01-14,Tecnología,Tablet,Molina,30000,3000,Baja,Q2 – Ventas medio-bajas
+1061,194,3,15000,0.0,45000,2025-03-07,Vestimenta,Jeans,Salamanca,45000,0,Media,Q3 – Ventas medio-altas
+1164,195,5,20000,0.0,100000,2025-03-21,Vestimenta,Chaqueta,Santo Domingo,100000,0,Alta,Q4 – Ventas altas
+1050,196,1,15000,0.1,13500,2025-03-21,Vestimenta,Zapatillas,Laguna Blanca,15000,1500,Baja,Q1 – Ventas bajas
+1171,197,5,15000,0.05,71250,2025-02-05,Tecnología,Notebook,Melipilla,75000,3750,Media,Q4 – Ventas altas
+1151,198,1,5000,0.0,5000,2025-03-05,Vestimenta,Chaqueta,Ránquil,5000,0,Baja,Q1 – Ventas bajas
+1058,199,2,20000,0.05,40000,2025-01-22,Salud,Alcohol Gel,Antuco,40000,0,Media,Q3 – Ventas medio-altas
+1117,200,4,10000,0.2,32000,2025-01-19,Vestimenta,Zapatillas,Nacimiento,40000,8000,Media,Q2 – Ventas medio-bajas
+1159,201,1,20000,0.05,19000,2025-01-26,Deportes,Caminadora,Maule,20000,1000,Baja,Q1 – Ventas bajas
+1095,202,5,20000,0.05,95000,2025-03-22,Vestimenta,Jeans,Cholchol,100000,5000,Alta,Q4 – Ventas altas
+1179,203,2,20000,0.05,38000,2025-02-21,Tecnología,Monitor,Los Andes,40000,2000,Media,Q2 – Ventas medio-bajas
+1112,204,1,5000,0.0,5000,2025-02-14,Deportes,Bicicleta,Collipulli,5000,0,Baja,Q1 – Ventas bajas
+1061,205,3,10000,0.0,30000,2025-02-02,ElectroHogar,Hervidor Eléctrico,Licantén,30000,0,Media,Q2 – Ventas medio-bajas
+1185,206,4,10000,0.0,40000,2025-03-25,Vestimenta,Jeans,Lanco,40000,0,Media,Q3 – Ventas medio-altas
+1051,207,1,10000,0.0,10000,2025-01-02,Deportes,Caminadora,Purranque,10000,0,Baja,Q1 – Ventas bajas
+1011,208,2,5000,0.1,9000,2025-02-27,ElectroHogar,Lavadora,Los Sauces,10000,1000,Baja,Q1 – Ventas bajas
+1038,209,3,30000,0.05,85500,2025-03-11,Vestimenta,Polera,Loncoche,90000,4500,Alta,Q4 – Ventas altas
+1129,210,2,15000,0.15,25500,2025-02-27,Deportes,Caminadora,Quinta de Tilcoco,30000,4500,Baja,Q2 – Ventas medio-bajas
+1130,211,2,10000,0.05,17000,2025-02-10,Vestimenta,Zapatillas,Temuco,20000,3000,Baja,Q1 – Ventas bajas
+1112,212,3,10000,0.0,30000,2025-02-01,Vestimenta,Polera,Puyehue,30000,0,Media,Q2 – Ventas medio-bajas
+1100,213,2,15000,0.1,27000,2025-01-31,Vestimenta,Polera,Santo Domingo,30000,3000,Baja,Q2 – Ventas medio-bajas
+1112,214,3,15000,0.05,42750,2025-03-03,Salud,Vitaminas,Renca,45000,2250,Media,Q3 – Ventas medio-altas
+1183,215,1,15000,0.15,12750,2025-01-01,Vestimenta,Chaqueta,Tirúa,15000,2250,Baja,Q1 – Ventas bajas
+1080,216,3,30000,0.0,90000,2025-02-24,Deportes,Mancuernas,Alto Hospicio,90000,0,Alta,Q4 – Ventas altas
+1186,217,3,15000,0.1,40500,2025-02-01,Deportes,Bicicleta,Gorbea,45000,4500,Media,Q3 – Ventas medio-altas
+1112,218,4,30000,0.05,112500,2025-01-04,Vestimenta,Zapatillas,Andacollo,120000,7500,Alta,Q4 – Ventas altas
+1001,219,3,20000,0.0,60000,2025-02-22,Deportes,Pelota Fútbol,San Vicente,60000,0,Media,Q4 – Ventas altas
+1129,220,3,10000,0.0,30000,2025-01-20,Deportes,Caminadora,Los Muermos,30000,0,Media,Q2 – Ventas medio-bajas
+1053,221,1,30000,0.1,27000,2025-02-19,Salud,Mascarillas,Antuco,30000,3000,Baja,Q2 – Ventas medio-bajas
+1086,222,4,10000,0.1,36000,2025-01-06,ElectroHogar,Lavadora,Panquehue,40000,4000,Media,Q2 – Ventas medio-bajas
+1128,223,5,20000,0.0,100000,2025-03-04,Tecnología,Audífonos,Tomé,100000,0,Alta,Q4 – Ventas altas
+1146,224,1,10000,0.05,9500,2025-02-14,Vestimenta,Camisa,Quilicura,10000,500,Baja,Q1 – Ventas bajas
+1125,225,1,20000,0.0,20000,2025-01-31,Vestimenta,Zapatillas,Primavera,20000,0,Baja,Q1 – Ventas bajas
+1129,226,5,20000,0.1,90000,2025-02-11,Deportes,Caminadora,Frutillar,100000,10000,Alta,Q4 – Ventas altas
+1052,227,3,20000,0.0,60000,2025-01-22,Salud,Proteína,San José de Maipo,60000,0,Media,Q4 – Ventas altas
+1171,228,2,20000,0.15,34000,2025-02-22,Salud,Termómetro,Mulchén,40000,6000,Media,Q2 – Ventas medio-bajas
+1159,229,4,10000,0.0,40000,2025-02-03,ElectroHogar,Refrigerador,Macul,40000,0,Media,Q3 – Ventas medio-altas
+1197,230,2,5000,0.0,10000,2025-02-11,Deportes,Pelota Fútbol,Chanco,10000,0,Baja,Q1 – Ventas bajas
+1159,231,5,15000,0.0,75000,2025-01-17,Tecnología,Smartphone,Primavera,75000,0,Media,Q4 – Ventas altas
+1067,232,1,10000,0.0,10000,2025-01-11,Salud,Alcohol Gel,Fresia,10000,0,Baja,Q1 – Ventas bajas
+1182,233,1,15000,0.05,14250,2025-02-05,Deportes,Mancuernas,Pitrufquén,15000,750,Baja,Q1 – Ventas bajas
+1183,234,4,10000,0.0,40000,2025-02-04,ElectroHogar,Hervidor Eléctrico,San Pablo,40000,0,Media,Q3 – Ventas medio-altas
+1122,235,1,30000,0.15,25500,2025-02-04,ElectroHogar,Lavadora,Codegua,30000,4500,Baja,Q2 – Ventas medio-bajas
+1144,236,1,15000,0.05,15000,2025-01-30,Tecnología,Audífonos,Mejillones,15000,0,Baja,Q1 – Ventas bajas
+1037,237,4,20000,0.0,80000,2025-03-12,Vestimenta,Polera,Valparaíso,80000,0,Alta,Q4 – Ventas altas
+1023,238,4,10000,0.0,40000,2025-01-24,Deportes,Bicicleta,Chanco,40000,0,Media,Q3 – Ventas medio-altas
+1068,239,5,20000,0.0,100000,2025-03-30,Deportes,Bicicleta,Pumanque,100000,0,Alta,Q4 – Ventas altas
+1115,240,1,30000,0.0,30000,2025-03-22,ElectroHogar,Lavadora,O'Higgins,30000,0,Media,Q2 – Ventas medio-bajas
+1097,241,1,15000,0.05,14250,2025-03-15,Tecnología,Smartphone,Galvarino,15000,750,Baja,Q1 – Ventas bajas
+1197,242,5,15000,0.05,71250,2025-02-28,Tecnología,Audífonos,San Pedro,75000,3750,Media,Q4 – Ventas altas
+1138,243,3,20000,0.05,57000,2025-02-03,Vestimenta,Chaqueta,Cisnes,60000,3000,Media,Q3 – Ventas medio-altas
+1143,244,3,10000,0.05,28500,2025-01-25,Tecnología,Notebook,Cabildo,30000,1500,Baja,Q2 – Ventas medio-bajas
+1096,245,3,15000,0.05,42750,2025-01-25,Vestimenta,Chaqueta,Tiltil,45000,2250,Media,Q3 – Ventas medio-altas
+1123,246,5,10000,0.0,50000,2025-01-14,Vestimenta,Camisa,Villarrica,50000,0,Media,Q3 – Ventas medio-altas
+1186,247,1,10000,0.05,9500,2025-01-27,Vestimenta,Jeans,Lolol,10000,500,Baja,Q1 – Ventas bajas
+1069,248,5,10000,0.2,40000,2025-02-25,Deportes,Raqueta,Río Ibáñez,50000,10000,Media,Q3 – Ventas medio-altas
+1092,249,5,5000,0.05,23750,2025-03-10,Vestimenta,Chaqueta,San Pedro de la Paz,25000,1250,Baja,Q2 – Ventas medio-bajas
+1002,250,3,5000,0.1,13500,2025-01-19,ElectroHogar,Refrigerador,Tiltil,15000,1500,Baja,Q1 – Ventas bajas
+1147,251,2,10000,0.0,20000,2025-01-05,ElectroHogar,Refrigerador,Dalcahue,20000,0,Baja,Q1 – Ventas bajas
+1186,252,1,30000,0.1,27000,2025-01-04,ElectroHogar,Microondas,Quilicura,30000,3000,Baja,Q2 – Ventas medio-bajas
+1163,253,3,15000,0.1,40500,2025-02-27,Vestimenta,Jeans,Palmilla,45000,4500,Media,Q3 – Ventas medio-altas
+1146,254,2,30000,0.05,57000,2025-03-13,Vestimenta,Chaqueta,Antuco,60000,3000,Media,Q3 – Ventas medio-altas
+1089,255,2,15000,0.3,21000,2025-03-27,Tecnología,Smartphone,Quinchao,30000,9000,Baja,Q2 – Ventas medio-bajas
+1194,256,4,10000,0.0,40000,2025-01-18,ElectroHogar,Lavadora,Renaico,40000,0,Media,Q3 – Ventas medio-altas
+1146,257,1,15000,0.0,15000,2025-03-21,ElectroHogar,Refrigerador,Pinto,15000,0,Baja,Q1 – Ventas bajas
+1147,258,2,15000,0.1,27000,2025-03-26,Salud,Mascarillas,Laja,30000,3000,Baja,Q2 – Ventas medio-bajas
+1095,259,3,10000,0.15,25500,2025-01-31,Deportes,Bicicleta,Aysén,30000,4500,Baja,Q2 – Ventas medio-bajas
+1198,260,4,15000,0.0,60000,2025-01-07,Salud,Mascarillas,Camarones,60000,0,Media,Q4 – Ventas altas
+1051,261,1,10000,0.0,10000,2025-01-04,Salud,Proteína,Purranque,10000,0,Baja,Q1 – Ventas bajas
+1160,262,5,15000,0.0,75000,2025-01-03,ElectroHogar,Aspiradora,Nueva Imperial,75000,0,Media,Q4 – Ventas altas
+1167,263,3,15000,0.0,45000,2025-03-07,Tecnología,Notebook,Porvenir,45000,0,Media,Q3 – Ventas medio-altas
+1127,264,2,10000,0.1,18000,2025-01-21,ElectroHogar,Aspiradora,Mejillones,20000,2000,Baja,Q1 – Ventas bajas
+1038,265,2,5000,0.05,9500,2025-01-20,Salud,Proteína,Quinta de Tilcoco,10000,500,Baja,Q1 – Ventas bajas
+1081,266,3,20000,0.0,60000,2025-01-18,Deportes,Mancuernas,Angol,60000,0,Media,Q4 – Ventas altas
+1103,267,2,15000,0.0,30000,2025-03-30,Tecnología,Audífonos,Los Lagos,30000,0,Media,Q2 – Ventas medio-bajas
+1128,268,4,5000,0.0,20000,2025-01-12,Tecnología,Audífonos,Peumo,20000,0,Baja,Q1 – Ventas bajas
+1010,269,1,30000,0.0,30000,2025-02-18,Tecnología,Monitor,San Pedro,30000,0,Media,Q2 – Ventas medio-bajas
+1184,270,4,5000,0.05,19000,2025-03-30,Tecnología,Notebook,Quinchao,20000,1000,Baja,Q1 – Ventas bajas
+1177,271,2,15000,0.3,21000,2025-01-29,Deportes,Mancuernas,Hualqui,30000,9000,Baja,Q2 – Ventas medio-bajas
+1150,272,5,30000,0.15,112500,2025-01-29,Salud,Mascarillas,Peumo,150000,37500,Alta,Q4 – Ventas altas
+1158,273,1,10000,0.0,10000,2025-03-18,Vestimenta,Jeans,Coelemu,10000,0,Baja,Q1 – Ventas bajas
+1041,274,1,10000,0.15,8500,2025-03-13,ElectroHogar,Aspiradora,Peralillo,10000,1500,Baja,Q1 – Ventas bajas
+1098,275,3,10000,0.1,27000,2025-03-12,ElectroHogar,Lavadora,Rinconada,30000,3000,Baja,Q2 – Ventas medio-bajas
+1006,276,3,10000,0.1,27000,2025-03-28,ElectroHogar,Aspiradora,San Pedro,30000,3000,Baja,Q2 – Ventas medio-bajas
+1143,277,5,10000,0.05,47500,2025-01-29,Salud,Termómetro,Talca,50000,2500,Media,Q3 – Ventas medio-altas
+1089,278,1,15000,0.05,15000,2025-02-02,Salud,Termómetro,San Javier,15000,0,Baja,Q1 – Ventas bajas
+1111,279,5,5000,0.0,25000,2025-01-10,Tecnología,Audífonos,Carahue,25000,0,Baja,Q2 – Ventas medio-bajas
+1059,280,3,15000,0.0,45000,2025-02-23,Vestimenta,Zapatillas,Arauco,45000,0,Media,Q3 – Ventas medio-altas
+1112,281,3,30000,0.05,90000,2025-03-18,Deportes,Mancuernas,Cunco,90000,0,Alta,Q4 – Ventas altas
+1001,282,1,20000,0.0,20000,2025-02-04,Salud,Proteína,Los Andes,20000,0,Baja,Q1 – Ventas bajas
+1128,283,4,15000,0.05,57000,2025-01-27,ElectroHogar,Refrigerador,San Pedro,60000,3000,Media,Q3 – Ventas medio-altas
+1047,284,2,10000,0.1,18000,2025-02-09,Deportes,Mancuernas,Providencia,20000,2000,Baja,Q1 – Ventas bajas
+1139,285,3,15000,0.05,42750,2025-01-12,Salud,Mascarillas,Macul,45000,2250,Media,Q3 – Ventas medio-altas
+1196,286,3,15000,0.0,45000,2025-02-09,ElectroHogar,Lavadora,San Pedro,45000,0,Media,Q3 – Ventas medio-altas
+1036,287,4,15000,0.2,48000,2025-01-10,Deportes,Mancuernas,Contulmo,60000,12000,Media,Q3 – Ventas medio-altas
+1159,288,4,10000,0.2,32000,2025-01-27,Vestimenta,Chaqueta,Arica,40000,8000,Media,Q2 – Ventas medio-bajas
+1008,289,5,20000,0.1,90000,2025-01-26,Vestimenta,Zapatillas,Río Hurtado,100000,10000,Alta,Q4 – Ventas altas
+1098,290,5,15000,0.3,52500,2025-02-28,ElectroHogar,Lavadora,Lumaco,75000,22500,Media,Q3 – Ventas medio-altas
+1146,291,2,10000,0.05,19000,2025-01-16,Deportes,Caminadora,Calera de Tango,20000,1000,Baja,Q1 – Ventas bajas
+1047,292,2,10000,0.2,16000,2025-03-28,Salud,Termómetro,Requínoa,20000,4000,Baja,Q1 – Ventas bajas
+1130,293,1,15000,0.0,15000,2025-02-12,Vestimenta,Jeans,Loncoche,15000,0,Baja,Q1 – Ventas bajas
+1147,294,5,20000,0.0,100000,2025-02-09,ElectroHogar,Aspiradora,Puqueldón,100000,0,Alta,Q4 – Ventas altas
+1151,295,3,20000,0.0,60000,2025-03-29,ElectroHogar,Hervidor Eléctrico,Timaukel,60000,0,Media,Q4 – Ventas altas
+1053,296,5,20000,0.0,100000,2025-01-23,Vestimenta,Camisa,Lago Verde,100000,0,Alta,Q4 – Ventas altas
+1119,297,3,5000,0.0,15000,2025-03-04,Deportes,Raqueta,Longaví,15000,0,Baja,Q1 – Ventas bajas
+1160,298,4,15000,0.05,57000,2025-02-15,Deportes,Bicicleta,Lanco,60000,3000,Media,Q3 – Ventas medio-altas
+1151,299,5,15000,0.1,67500,2025-01-21,Salud,Vitaminas,Santo Domingo,75000,7500,Media,Q4 – Ventas altas
+1115,300,4,5000,0.05,19000,2025-03-09,Tecnología,Monitor,Pemuco,20000,1000,Baja,Q1 – Ventas bajas
+1074,301,2,10000,0.0,20000,2025-02-15,Tecnología,Audífonos,Mulchén,20000,0,Baja,Q1 – Ventas bajas
+1112,302,2,20000,0.15,34000,2025-01-23,Salud,Termómetro,Quemchi,40000,6000,Media,Q2 – Ventas medio-bajas
+1199,303,1,10000,0.05,9500,2025-02-13,Salud,Termómetro,San Ramón,10000,500,Baja,Q1 – Ventas bajas
+1163,304,5,15000,0.0,75000,2025-03-17,Deportes,Pelota Fútbol,Chépica,75000,0,Media,Q4 – Ventas altas
+1165,305,4,10000,0.1,36000,2025-01-16,Vestimenta,Jeans,Valdivia,40000,4000,Media,Q2 – Ventas medio-bajas
+1103,306,3,5000,0.0,15000,2025-01-12,Salud,Mascarillas,Monte Patria,15000,0,Baja,Q1 – Ventas bajas
+1083,307,2,10000,0.0,20000,2025-03-29,Salud,Termómetro,Mulchén,20000,0,Baja,Q1 – Ventas bajas
+1111,308,2,30000,0.2,48000,2025-01-22,Deportes,Raqueta,Colbún,60000,12000,Media,Q3 – Ventas medio-altas
+1098,309,3,20000,0.0,60000,2025-02-26,ElectroHogar,Microondas,Marchihue,60000,0,Media,Q4 – Ventas altas
+1152,310,4,30000,0.05,112500,2025-02-16,Tecnología,Smartphone,Hualqui,120000,7500,Alta,Q4 – Ventas altas
+1092,311,4,15000,0.15,51000,2025-01-05,ElectroHogar,Refrigerador,Cisnes,60000,9000,Media,Q3 – Ventas medio-altas
+1145,312,5,10000,0.1,45000,2025-01-01,Vestimenta,Polera,Angol,50000,5000,Media,Q3 – Ventas medio-altas
+1127,313,5,15000,0.05,75000,2025-01-13,Tecnología,Tablet,Pitrufquén,75000,0,Media,Q4 – Ventas altas
+1109,314,1,15000,0.0,15000,2025-03-22,Tecnología,Notebook,Padre Hurtado,15000,0,Baja,Q1 – Ventas bajas
+1081,315,2,20000,0.0,40000,2025-01-10,Tecnología,Audífonos,San Esteban,40000,0,Media,Q3 – Ventas medio-altas
+1193,316,5,5000,0.05,23750,2025-02-23,Deportes,Caminadora,Peñaflor,25000,1250,Baja,Q2 – Ventas medio-bajas
+1053,317,4,15000,0.05,57000,2025-01-14,ElectroHogar,Refrigerador,Litueche,60000,3000,Media,Q3 – Ventas medio-altas
+1162,318,3,10000,0.0,30000,2025-01-24,ElectroHogar,Aspiradora,Negrete,30000,0,Media,Q2 – Ventas medio-bajas
+1188,319,4,10000,0.2,32000,2025-02-10,Deportes,Raqueta,Ñuñoa,40000,8000,Media,Q2 – Ventas medio-bajas
+1168,320,2,20000,0.05,38000,2025-01-02,ElectroHogar,Lavadora,Temuco,40000,2000,Media,Q2 – Ventas medio-bajas
+1160,321,4,15000,0.0,60000,2025-02-16,Deportes,Raqueta,Corral,60000,0,Media,Q4 – Ventas altas
+1067,322,1,10000,0.05,9500,2025-03-10,Tecnología,Audífonos,Lumaco,10000,500,Baja,Q1 – Ventas bajas
+1032,323,2,10000,0.1,18000,2025-02-14,Vestimenta,Jeans,Colbún,20000,2000,Baja,Q1 – Ventas bajas
+1141,324,3,15000,0.0,45000,2025-03-12,Vestimenta,Camisa,Lo Barnechea,45000,0,Media,Q3 – Ventas medio-altas
+1020,325,1,20000,0.0,20000,2025-03-10,Vestimenta,Polera,Coelemu,20000,0,Baja,Q1 – Ventas bajas
+1047,326,2,20000,0.15,34000,2025-01-13,Deportes,Raqueta,Santa Cruz,40000,6000,Media,Q2 – Ventas medio-bajas
+1147,327,3,30000,0.05,85500,2025-02-12,Deportes,Bicicleta,Calera,90000,4500,Alta,Q4 – Ventas altas
+1127,328,1,20000,0.05,19000,2025-03-18,Deportes,Raqueta,Navidad,20000,1000,Baja,Q1 – Ventas bajas
+1135,329,1,10000,0.05,9500,2025-01-12,Tecnología,Notebook,El Monte,10000,500,Baja,Q1 – Ventas bajas
+1134,330,2,15000,0.0,30000,2025-03-22,ElectroHogar,Hervidor Eléctrico,Pinto,30000,0,Media,Q2 – Ventas medio-bajas
+1194,331,5,15000,0.0,75000,2025-03-28,ElectroHogar,Hervidor Eléctrico,Cisnes,75000,0,Media,Q4 – Ventas altas
+1144,332,1,10000,0.05,9500,2025-03-15,Vestimenta,Chaqueta,Alto Hospicio,10000,500,Baja,Q1 – Ventas bajas
+1127,333,1,20000,0.0,20000,2025-03-20,Deportes,Caminadora,Bulnes,20000,0,Baja,Q1 – Ventas bajas
+1032,334,3,5000,0.0,15000,2025-01-09,Tecnología,Notebook,Los Álamos,15000,0,Baja,Q1 – Ventas bajas
+1175,335,4,30000,0.15,102000,2025-03-19,Salud,Vitaminas,Freirina,120000,18000,Alta,Q4 – Ventas altas
+1186,336,2,15000,0.3,21000,2025-02-11,ElectroHogar,Refrigerador,Los Vilos,30000,9000,Baja,Q2 – Ventas medio-bajas
+1114,337,2,15000,0.1,27000,2025-03-05,Tecnología,Monitor,Empedrado,30000,3000,Baja,Q2 – Ventas medio-bajas
+1118,338,5,15000,0.15,63750,2025-01-02,Tecnología,Monitor,Cerro Navia,75000,11250,Media,Q4 – Ventas altas
+1021,339,5,20000,0.0,100000,2025-01-19,Deportes,Pelota Fútbol,Osorno,100000,0,Alta,Q4 – Ventas altas
+1157,340,2,15000,0.2,24000,2025-02-22,Salud,Proteína,Algarrobo,30000,6000,Baja,Q2 – Ventas medio-bajas
+1037,341,5,15000,0.0,75000,2025-03-10,ElectroHogar,Hervidor Eléctrico,Pucón,75000,0,Media,Q4 – Ventas altas
+1108,342,3,5000,0.2,12000,2025-02-22,Salud,Mascarillas,Vilcún,15000,3000,Baja,Q1 – Ventas bajas
+1050,343,2,15000,0.3,21000,2025-02-22,Vestimenta,Zapatillas,Tomé,30000,9000,Baja,Q2 – Ventas medio-bajas
+1181,344,5,10000,0.1,45000,2025-03-05,Salud,Vitaminas,La Cisterna,50000,5000,Media,Q3 – Ventas medio-altas
+1007,345,2,20000,0.3,28000,2025-02-02,Vestimenta,Camisa,San Nicolás,40000,12000,Baja,Q2 – Ventas medio-bajas
+1026,346,4,15000,0.05,57000,2025-01-22,Vestimenta,Chaqueta,Cabildo,60000,3000,Media,Q3 – Ventas medio-altas
+1026,347,1,15000,0.05,15000,2025-02-07,Deportes,Pelota Fútbol,Quinchao,15000,0,Baja,Q1 – Ventas bajas
+1020,348,2,5000,0.05,9500,2025-01-18,Deportes,Mancuernas,Macul,10000,500,Baja,Q1 – Ventas bajas
+1029,349,1,5000,0.05,4750,2025-03-01,Salud,Proteína,Cabildo,5000,250,Baja,Q1 – Ventas bajas
+1096,350,5,20000,0.0,100000,2025-02-28,ElectroHogar,Refrigerador,Timaukel,100000,0,Alta,Q4 – Ventas altas
+1027,351,1,5000,0.05,4750,2025-03-29,ElectroHogar,Microondas,Paredones,5000,250,Baja,Q1 – Ventas bajas
+1110,352,2,5000,0.3,7000,2025-01-03,Salud,Termómetro,Purén,10000,3000,Baja,Q1 – Ventas bajas
+1191,353,4,5000,0.0,20000,2025-03-24,Tecnología,Audífonos,Puyehue,20000,0,Baja,Q1 – Ventas bajas
+1196,354,5,30000,0.1,112500,2025-01-19,ElectroHogar,Refrigerador,Cabrero,150000,37500,Alta,Q4 – Ventas altas
+1060,355,2,20000,0.2,32000,2025-01-12,Tecnología,Tablet,San Pedro,40000,8000,Media,Q2 – Ventas medio-bajas
+1047,356,5,10000,0.2,40000,2025-01-11,ElectroHogar,Hervidor Eléctrico,Los Ángeles,50000,10000,Media,Q3 – Ventas medio-altas
+1146,357,3,10000,0.2,24000,2025-01-17,ElectroHogar,Aspiradora,Calbuco,30000,6000,Baja,Q2 – Ventas medio-bajas
+1003,358,1,10000,0.05,9500,2025-01-23,ElectroHogar,Refrigerador,Los Lagos,10000,500,Baja,Q1 – Ventas bajas
+1034,359,3,20000,0.3,42000,2025-03-01,Salud,Mascarillas,Los Álamos,60000,18000,Media,Q3 – Ventas medio-altas
+1191,360,2,15000,0.1,27000,2025-01-09,Salud,Proteína,Cabo de Hornos,30000,3000,Baja,Q2 – Ventas medio-bajas
+1048,361,4,10000,0.0,40000,2025-01-08,Salud,Mascarillas,Nueva Imperial,40000,0,Media,Q3 – Ventas medio-altas
+1016,362,5,10000,0.05,47500,2025-01-24,Deportes,Bicicleta,Las Condes,50000,2500,Media,Q3 – Ventas medio-altas
+1171,363,1,5000,0.1,4500,2025-02-10,ElectroHogar,Lavadora,Estación Central,5000,500,Baja,Q1 – Ventas bajas
+1157,364,5,15000,0.0,75000,2025-02-17,Deportes,Bicicleta,Rengo,75000,0,Media,Q4 – Ventas altas
+1045,365,2,20000,0.05,38000,2025-01-31,Deportes,Mancuernas,Loncoche,40000,2000,Media,Q2 – Ventas medio-bajas
+1116,366,5,10000,0.1,45000,2025-03-31,ElectroHogar,Hervidor Eléctrico,Vichuquén,50000,5000,Media,Q3 – Ventas medio-altas
+1005,367,1,5000,0.0,5000,2025-01-31,Vestimenta,Polera,Los Álamos,5000,0,Baja,Q1 – Ventas bajas
+1098,368,2,5000,0.05,9500,2025-01-30,Deportes,Mancuernas,Panquehue,10000,500,Baja,Q1 – Ventas bajas
+1123,369,5,30000,0.1,112500,2025-03-21,Vestimenta,Chaqueta,Primavera,150000,37500,Alta,Q4 – Ventas altas
+1036,370,4,10000,0.05,38000,2025-01-09,ElectroHogar,Aspiradora,Retiro,40000,2000,Media,Q2 – Ventas medio-bajas
+1023,371,2,20000,0.05,40000,2025-03-24,ElectroHogar,Refrigerador,Lanco,40000,0,Media,Q3 – Ventas medio-altas
+1092,372,2,15000,0.05,30000,2025-03-12,Salud,Alcohol Gel,Diego de Almagro,30000,0,Media,Q2 – Ventas medio-bajas
+1045,373,4,10000,0.0,40000,2025-01-31,Deportes,Bicicleta,Torres del Paine,40000,0,Media,Q3 – Ventas medio-altas
+1180,374,3,10000,0.2,24000,2025-02-26,Tecnología,Notebook,San Antonio,30000,6000,Baja,Q2 – Ventas medio-bajas
+1094,375,1,10000,0.0,10000,2025-03-30,ElectroHogar,Hervidor Eléctrico,San Pablo,10000,0,Baja,Q1 – Ventas bajas
+1098,376,3,15000,0.05,42750,2025-03-29,Salud,Proteína,Curepto,45000,2250,Media,Q3 – Ventas medio-altas
+1187,377,5,20000,0.0,100000,2025-01-25,Salud,Proteína,San Felipe,100000,0,Alta,Q4 – Ventas altas
+1115,378,4,15000,0.0,60000,2025-03-03,Deportes,Bicicleta,Río Verde,60000,0,Media,Q4 – Ventas altas
+1190,379,3,15000,0.15,38250,2025-02-03,Tecnología,Monitor,Huara,45000,6750,Media,Q3 – Ventas medio-altas
+1159,380,2,5000,0.1,9000,2025-01-30,Deportes,Raqueta,Padre Las Casas,10000,1000,Baja,Q1 – Ventas bajas
+1160,381,5,30000,0.0,112500,2025-03-03,Tecnología,Monitor,Puente Alto,150000,37500,Alta,Q4 – Ventas altas
+1066,382,5,20000,0.05,95000,2025-01-08,Deportes,Caminadora,El Carmen,100000,5000,Alta,Q4 – Ventas altas
+1127,383,3,10000,0.0,30000,2025-02-19,Tecnología,Tablet,Iquique,30000,0,Media,Q2 – Ventas medio-bajas
+1017,384,3,30000,0.05,85500,2025-03-28,Salud,Mascarillas,San Rosendo,90000,4500,Alta,Q4 – Ventas altas
+1024,385,4,15000,0.1,54000,2025-02-28,ElectroHogar,Lavadora,San Gregorio,60000,6000,Media,Q3 – Ventas medio-altas
+1053,386,1,15000,0.0,15000,2025-01-15,Deportes,Mancuernas,Placilla,15000,0,Baja,Q1 – Ventas bajas
+1057,387,3,20000,0.0,60000,2025-01-15,Deportes,Pelota Fútbol,Lago Verde,60000,0,Media,Q4 – Ventas altas
+1066,388,3,20000,0.0,60000,2025-02-26,Deportes,Raqueta,San Ignacio,60000,0,Media,Q4 – Ventas altas
+1103,389,2,15000,0.2,24000,2025-03-29,ElectroHogar,Lavadora,Paredones,30000,6000,Baja,Q2 – Ventas medio-bajas
+1173,390,5,10000,0.3,35000,2025-01-25,Tecnología,Notebook,Cañete,50000,15000,Media,Q2 – Ventas medio-bajas
+1023,391,1,10000,0.0,10000,2025-02-04,ElectroHogar,Aspiradora,Río Hurtado,10000,0,Baja,Q1 – Ventas bajas
+1113,392,2,30000,0.1,54000,2025-01-11,ElectroHogar,Refrigerador,Río Verde,60000,6000,Media,Q3 – Ventas medio-altas
+1031,393,4,10000,0.0,40000,2025-01-25,Deportes,Mancuernas,Santa Juana,40000,0,Media,Q3 – Ventas medio-altas
+1174,394,4,10000,0.0,40000,2025-03-09,Deportes,Bicicleta,San Fabián,40000,0,Media,Q3 – Ventas medio-altas
+1085,395,3,15000,0.1,40500,2025-02-09,Salud,Alcohol Gel,Isla de Maipo,45000,4500,Media,Q3 – Ventas medio-altas
+1150,396,3,15000,0.2,36000,2025-02-03,Tecnología,Audífonos,Longaví,45000,9000,Media,Q2 – Ventas medio-bajas
+1193,397,4,15000,0.2,48000,2025-02-16,Tecnología,Audífonos,Molina,60000,12000,Media,Q3 – Ventas medio-altas
+1126,398,3,30000,0.05,85500,2025-01-10,Tecnología,Smartphone,Doñihue,90000,4500,Alta,Q4 – Ventas altas
+1154,399,1,10000,0.0,10000,2025-01-26,Vestimenta,Chaqueta,Talcahuano,10000,0,Baja,Q1 – Ventas bajas
+1129,400,3,10000,0.1,27000,2025-01-19,Salud,Alcohol Gel,Curanilahue,30000,3000,Baja,Q2 – Ventas medio-bajas
+1016,401,5,10000,0.0,50000,2025-03-02,Deportes,Caminadora,Curicó,50000,0,Media,Q3 – Ventas medio-altas
+1103,402,3,20000,0.05,57000,2025-01-21,ElectroHogar,Aspiradora,Purranque,60000,3000,Media,Q3 – Ventas medio-altas
+1160,403,2,15000,0.0,30000,2025-02-18,Tecnología,Tablet,Las Cabras,30000,0,Media,Q2 – Ventas medio-bajas
+1136,404,1,10000,0.1,9000,2025-03-26,Salud,Vitaminas,Nogales,10000,1000,Baja,Q1 – Ventas bajas
+1042,405,2,20000,0.0,40000,2025-02-24,Salud,Alcohol Gel,Quillón,40000,0,Media,Q3 – Ventas medio-altas
+1175,406,2,20000,0.0,40000,2025-02-01,Deportes,Bicicleta,Coelemu,40000,0,Media,Q3 – Ventas medio-altas
+1038,407,5,20000,0.2,80000,2025-02-25,ElectroHogar,Lavadora,Isla de Maipo,100000,20000,Alta,Q4 – Ventas altas
+1169,408,1,30000,0.0,30000,2025-01-21,Tecnología,Smartphone,Talca,30000,0,Media,Q2 – Ventas medio-bajas
+1025,409,1,10000,0.05,9500,2025-03-26,Salud,Alcohol Gel,Pucón,10000,500,Baja,Q1 – Ventas bajas
+1098,410,1,20000,0.0,20000,2025-01-07,Deportes,Caminadora,Conchalí,20000,0,Baja,Q1 – Ventas bajas
+1049,411,1,15000,0.0,15000,2025-03-15,Tecnología,Smartphone,Cochamó,15000,0,Baja,Q1 – Ventas bajas
+1152,412,1,20000,0.05,20000,2025-01-15,Vestimenta,Chaqueta,San Javier,20000,0,Baja,Q1 – Ventas bajas
+1151,413,5,20000,0.0,100000,2025-01-15,Deportes,Caminadora,San Pablo,100000,0,Alta,Q4 – Ventas altas
+1012,414,3,20000,0.15,51000,2025-01-07,ElectroHogar,Hervidor Eléctrico,La Pintana,60000,9000,Media,Q3 – Ventas medio-altas
+1059,415,2,15000,0.0,30000,2025-02-10,Deportes,Bicicleta,Diego de Almagro,30000,0,Media,Q2 – Ventas medio-bajas
+1134,416,1,10000,0.2,8000,2025-03-26,Deportes,Pelota Fútbol,Tortel,10000,2000,Baja,Q1 – Ventas bajas
+1056,417,3,15000,0.05,42750,2025-03-21,Salud,Proteína,El Quisco,45000,2250,Media,Q3 – Ventas medio-altas
+1035,418,3,30000,0.05,85500,2025-01-13,Vestimenta,Camisa,Placilla,90000,4500,Alta,Q4 – Ventas altas
+1172,419,2,30000,0.05,57000,2025-02-01,Salud,Proteína,Peralillo,60000,3000,Media,Q3 – Ventas medio-altas
+1019,420,5,5000,0.05,23750,2025-01-03,Deportes,Raqueta,La Reina,25000,1250,Baja,Q2 – Ventas medio-bajas
+1064,421,4,10000,0.1,36000,2025-02-02,ElectroHogar,Lavadora,Malloa,40000,4000,Media,Q2 – Ventas medio-bajas
+1007,422,4,10000,0.0,40000,2025-02-25,Tecnología,Monitor,San Pedro de Atacama,40000,0,Media,Q3 – Ventas medio-altas
+1143,423,3,20000,0.0,60000,2025-03-02,Vestimenta,Jeans,Coelemu,60000,0,Media,Q4 – Ventas altas
+1141,424,2,20000,0.15,34000,2025-02-28,Salud,Termómetro,Lumaco,40000,6000,Media,Q2 – Ventas medio-bajas
+1114,425,4,10000,0.2,32000,2025-03-24,Tecnología,Monitor,Pucón,40000,8000,Media,Q2 – Ventas medio-bajas
+1142,426,3,15000,0.15,38250,2025-02-21,Salud,Alcohol Gel,Chillán Viejo,45000,6750,Media,Q3 – Ventas medio-altas
+1091,427,5,20000,0.05,95000,2025-03-04,Salud,Alcohol Gel,Negrete,100000,5000,Alta,Q4 – Ventas altas
+1097,428,4,20000,0.1,72000,2025-02-02,Salud,Proteína,Ovalle,80000,8000,Media,Q4 – Ventas altas
+1065,429,3,15000,0.05,42750,2025-02-24,Tecnología,Notebook,Panguipulli,45000,2250,Media,Q3 – Ventas medio-altas
+1031,430,3,15000,0.05,42750,2025-01-01,Salud,Proteína,Linares,45000,2250,Media,Q3 – Ventas medio-altas
+1190,431,1,15000,0.0,15000,2025-03-13,Salud,Termómetro,Arauco,15000,0,Baja,Q1 – Ventas bajas
+1085,432,5,10000,0.05,47500,2025-01-31,Vestimenta,Zapatillas,Temuco,50000,2500,Media,Q3 – Ventas medio-altas
+1050,433,1,15000,0.0,15000,2025-02-24,Salud,Mascarillas,Curarrehue,15000,0,Baja,Q1 – Ventas bajas
+1152,434,2,15000,0.0,30000,2025-01-26,ElectroHogar,Refrigerador,Zapallar,30000,0,Media,Q2 – Ventas medio-bajas
+1185,435,1,20000,0.15,17000,2025-02-09,Salud,Termómetro,Negrete,20000,3000,Baja,Q1 – Ventas bajas
+1062,436,1,15000,0.0,15000,2025-03-05,ElectroHogar,Microondas,Iquique,15000,0,Baja,Q1 – Ventas bajas
+1189,437,4,20000,0.0,80000,2025-03-13,Vestimenta,Chaqueta,Lanco,80000,0,Alta,Q4 – Ventas altas
+1124,438,3,10000,0.0,30000,2025-01-24,Salud,Mascarillas,Cañete,30000,0,Media,Q2 – Ventas medio-bajas
+1149,439,5,15000,0.2,60000,2025-01-12,Vestimenta,Polera,Pedro Aguirre Cerda,75000,15000,Media,Q4 – Ventas altas
+1057,440,1,5000,0.05,4750,2025-02-28,Deportes,Caminadora,Canela,5000,250,Baja,Q1 – Ventas bajas
+1057,441,5,10000,0.05,47500,2025-03-17,Salud,Proteína,San Esteban,50000,2500,Media,Q3 – Ventas medio-altas
+1085,442,1,20000,0.15,17000,2025-01-01,Tecnología,Notebook,Lanco,20000,3000,Baja,Q1 – Ventas bajas
+1048,443,2,30000,0.15,51000,2025-02-03,ElectroHogar,Microondas,Tucapel,60000,9000,Media,Q3 – Ventas medio-altas
+1179,444,1,5000,0.0,5000,2025-01-02,ElectroHogar,Lavadora,San Felipe,5000,0,Baja,Q1 – Ventas bajas
+1169,445,4,15000,0.1,54000,2025-01-01,Vestimenta,Zapatillas,Papudo,60000,6000,Media,Q3 – Ventas medio-altas
+1069,446,3,20000,0.1,54000,2025-02-08,ElectroHogar,Microondas,Mariquina,60000,6000,Media,Q3 – Ventas medio-altas
+1014,447,2,10000,0.1,18000,2025-03-25,Deportes,Caminadora,Camarones,20000,2000,Baja,Q1 – Ventas bajas
+1053,448,1,15000,0.0,15000,2025-03-26,Vestimenta,Jeans,Cabrero,15000,0,Baja,Q1 – Ventas bajas
+1187,449,5,20000,0.15,85000,2025-02-19,Tecnología,Monitor,Lo Prado,100000,15000,Alta,Q4 – Ventas altas
+1100,450,2,15000,0.05,28500,2025-02-24,Vestimenta,Jeans,La Serena,30000,1500,Baja,Q2 – Ventas medio-bajas
+1007,451,2,10000,0.0,20000,2025-01-11,Salud,Vitaminas,Quellón,20000,0,Baja,Q1 – Ventas bajas
+1052,452,1,10000,0.05,9500,2025-02-03,Salud,Proteína,San Pedro,10000,500,Baja,Q1 – Ventas bajas
+1059,453,2,20000,0.0,40000,2025-02-06,ElectroHogar,Refrigerador,Paine,40000,0,Media,Q3 – Ventas medio-altas
+1107,454,5,15000,0.0,75000,2025-01-24,Deportes,Mancuernas,Machalí,75000,0,Media,Q4 – Ventas altas
+1004,455,2,5000,0.1,9000,2025-01-23,Vestimenta,Camisa,Galvarino,10000,1000,Baja,Q1 – Ventas bajas
+1102,456,5,20000,0.0,100000,2025-03-29,ElectroHogar,Refrigerador,Cholchol,100000,0,Alta,Q4 – Ventas altas
+1195,457,1,5000,0.05,4750,2025-01-29,ElectroHogar,Hervidor Eléctrico,Peumo,5000,250,Baja,Q1 – Ventas bajas
+1005,458,3,20000,0.05,57000,2025-02-26,Vestimenta,Jeans,Marchihue,60000,3000,Media,Q3 – Ventas medio-altas
+1108,459,2,10000,0.0,20000,2025-03-09,Tecnología,Notebook,Curacautín,20000,0,Baja,Q1 – Ventas bajas
+1115,460,3,30000,0.3,62999,2025-02-14,Deportes,Caminadora,Los Ángeles,90000,27001,Media,Q4 – Ventas altas
+1093,461,5,10000,0.0,50000,2025-03-26,Deportes,Mancuernas,Los Álamos,50000,0,Media,Q3 – Ventas medio-altas
+1046,462,2,10000,0.0,20000,2025-01-18,Tecnología,Audífonos,San Fabián,20000,0,Baja,Q1 – Ventas bajas
+1098,463,4,10000,0.0,40000,2025-02-09,Vestimenta,Jeans,Puyehue,40000,0,Media,Q3 – Ventas medio-altas
+1054,464,3,10000,0.0,30000,2025-01-02,Vestimenta,Jeans,Coquimbo,30000,0,Media,Q2 – Ventas medio-bajas
+1167,465,2,20000,0.0,40000,2025-01-06,Salud,Proteína,Isla de Pascua,40000,0,Media,Q3 – Ventas medio-altas
+1051,466,3,30000,0.1,81000,2025-03-31,Deportes,Raqueta,Panquehue,90000,9000,Alta,Q4 – Ventas altas
+1143,467,2,10000,0.2,16000,2025-02-21,Tecnología,Tablet,Chile Chico,20000,4000,Baja,Q1 – Ventas bajas
+1012,468,1,15000,0.0,15000,2025-03-25,ElectroHogar,Hervidor Eléctrico,Ovalle,15000,0,Baja,Q1 – Ventas bajas
+1113,469,3,20000,0.1,54000,2025-01-29,Salud,Termómetro,La Estrella,60000,6000,Media,Q3 – Ventas medio-altas
+1123,470,4,20000,0.1,72000,2025-01-08,ElectroHogar,Aspiradora,San Pedro,80000,8000,Media,Q4 – Ventas altas
+1105,471,4,15000,0.15,51000,2025-03-23,Salud,Alcohol Gel,San Ramón,60000,9000,Media,Q3 – Ventas medio-altas
+1157,472,5,10000,0.05,47500,2025-03-11,ElectroHogar,Hervidor Eléctrico,San Pedro,50000,2500,Media,Q3 – Ventas medio-altas
+1146,473,2,15000,0.0,30000,2025-03-20,Deportes,Caminadora,Nacimiento,30000,0,Media,Q2 – Ventas medio-bajas
+1144,474,3,15000,0.0,45000,2025-01-22,Deportes,Raqueta,Contulmo,45000,0,Media,Q3 – Ventas medio-altas
+1119,475,5,5000,0.1,22500,2025-02-23,Vestimenta,Chaqueta,Curacaví,25000,2500,Baja,Q2 – Ventas medio-bajas
+1062,476,3,15000,0.15,38250,2025-01-27,Deportes,Raqueta,Melipeuco,45000,6750,Media,Q3 – Ventas medio-altas
+1018,477,2,10000,0.0,20000,2025-01-22,Vestimenta,Zapatillas,San Pedro,20000,0,Baja,Q1 – Ventas bajas
+1091,478,4,20000,0.0,80000,2025-01-30,Salud,Termómetro,Yungay,80000,0,Alta,Q4 – Ventas altas
+1057,479,1,5000,0.2,4000,2025-02-18,Vestimenta,Polera,San Vicente,5000,1000,Baja,Q1 – Ventas bajas
+1182,480,4,15000,0.15,51000,2025-01-30,Vestimenta,Chaqueta,Loncoche,60000,9000,Media,Q3 – Ventas medio-altas
+1089,481,5,15000,0.3,52500,2025-02-11,ElectroHogar,Refrigerador,Camiña,75000,22500,Media,Q3 – Ventas medio-altas
+1116,482,1,15000,0.1,13500,2025-01-10,Salud,Mascarillas,Mulchén,15000,1500,Baja,Q1 – Ventas bajas
+1061,483,5,5000,0.0,25000,2025-01-12,Vestimenta,Zapatillas,Santa Juana,25000,0,Baja,Q2 – Ventas medio-bajas
+1022,484,2,15000,0.05,28500,2025-01-11,Tecnología,Tablet,Cisnes,30000,1500,Baja,Q2 – Ventas medio-bajas
+1126,485,1,15000,0.1,13500,2025-02-15,Vestimenta,Polera,Ollagüe,15000,1500,Baja,Q1 – Ventas bajas
+1136,486,5,15000,0.0,75000,2025-02-01,Salud,Termómetro,Machalí,75000,0,Media,Q4 – Ventas altas
+1139,487,2,15000,0.05,28500,2025-01-10,ElectroHogar,Refrigerador,Parral,30000,1500,Baja,Q2 – Ventas medio-bajas
+1128,488,4,15000,0.1,54000,2025-03-05,Vestimenta,Polera,Yerbas Buenas,60000,6000,Media,Q3 – Ventas medio-altas
+1057,489,2,20000,0.0,40000,2025-03-20,ElectroHogar,Microondas,Yungay,40000,0,Media,Q3 – Ventas medio-altas
+1121,490,3,10000,0.1,27000,2025-03-20,Deportes,Mancuernas,San Pedro,30000,3000,Baja,Q2 – Ventas medio-bajas
+1000,491,2,20000,0.05,38000,2025-01-23,ElectroHogar,Lavadora,Santa María,40000,2000,Media,Q2 – Ventas medio-bajas
+1033,492,2,15000,0.2,24000,2025-01-05,Vestimenta,Polera,San Pedro,30000,6000,Baja,Q2 – Ventas medio-bajas
+1095,493,3,5000,0.0,15000,2025-01-02,Tecnología,Notebook,San Ignacio,15000,0,Baja,Q1 – Ventas bajas
+1125,494,5,5000,0.0,25000,2025-01-28,ElectroHogar,Refrigerador,Sierra Gorda,25000,0,Baja,Q2 – Ventas medio-bajas
+1117,495,5,10000,0.05,47500,2025-01-10,ElectroHogar,Lavadora,Máfil,50000,2500,Media,Q3 – Ventas medio-altas
+1047,496,2,20000,0.0,40000,2025-01-26,Vestimenta,Chaqueta,Santo Domingo,40000,0,Media,Q3 – Ventas medio-altas
+1088,497,3,20000,0.1,54000,2025-02-16,Tecnología,Audífonos,San Javier,60000,6000,Media,Q3 – Ventas medio-altas
+1116,498,3,20000,0.1,54000,2025-02-01,Salud,Alcohol Gel,Ñuñoa,60000,6000,Media,Q3 – Ventas medio-altas
+1128,499,4,15000,0.0,60000,2025-03-23,Vestimenta,Chaqueta,San Gregorio,60000,0,Media,Q4 – Ventas altas
+1015,500,5,15000,0.05,71250,2025-01-21,Vestimenta,Jeans,Quinchao,75000,3750,Media,Q4 – Ventas altas
+1188,501,1,10000,0.05,9500,2025-01-16,Vestimenta,Camisa,Paillaco,10000,500,Baja,Q1 – Ventas bajas
+1191,502,5,10000,0.0,50000,2025-03-16,Vestimenta,Camisa,Puerto Octay,50000,0,Media,Q3 – Ventas medio-altas
+1190,503,5,15000,0.2,60000,2025-01-23,Tecnología,Monitor,San Ignacio,75000,15000,Media,Q4 – Ventas altas
+1068,504,4,5000,0.15,17000,2025-01-05,Deportes,Caminadora,Petorca,20000,3000,Baja,Q1 – Ventas bajas
+1021,505,1,10000,0.1,9000,2025-03-30,Salud,Vitaminas,Alto Hospicio,10000,1000,Baja,Q1 – Ventas bajas
+1092,506,4,15000,0.1,54000,2025-01-07,Tecnología,Notebook,Tucapel,60000,6000,Media,Q3 – Ventas medio-altas
+1194,507,1,20000,0.05,19000,2025-03-01,Tecnología,Monitor,Cabildo,20000,1000,Baja,Q1 – Ventas bajas
+1075,508,2,30000,0.2,48000,2025-03-26,Tecnología,Tablet,Lo Barnechea,60000,12000,Media,Q3 – Ventas medio-altas
+1153,509,1,30000,0.1,27000,2025-02-15,Deportes,Pelota Fútbol,Toltén,30000,3000,Baja,Q2 – Ventas medio-bajas
+1143,510,4,15000,0.1,54000,2025-02-08,Tecnología,Smartphone,Vallenar,60000,6000,Media,Q3 – Ventas medio-altas
+1178,511,5,15000,0.15,63750,2025-03-04,Salud,Alcohol Gel,La Reina,75000,11250,Media,Q4 – Ventas altas
+1085,512,1,15000,0.0,15000,2025-02-28,Vestimenta,Polera,Iquique,15000,0,Baja,Q1 – Ventas bajas
+1184,513,1,20000,0.15,17000,2025-02-09,Vestimenta,Chaqueta,María Elena,20000,3000,Baja,Q1 – Ventas bajas
+1028,514,3,10000,0.05,30000,2025-02-08,ElectroHogar,Refrigerador,Yumbel,30000,0,Media,Q2 – Ventas medio-bajas
+1068,515,5,15000,0.0,75000,2025-02-07,ElectroHogar,Lavadora,Papudo,75000,0,Media,Q4 – Ventas altas
+1046,516,2,20000,0.0,40000,2025-02-04,Vestimenta,Camisa,Panguipulli,40000,0,Media,Q3 – Ventas medio-altas
+1093,517,4,10000,0.3,28000,2025-02-06,Salud,Vitaminas,San Pedro,40000,12000,Baja,Q2 – Ventas medio-bajas
+1189,518,2,15000,0.15,25500,2025-03-02,Salud,Mascarillas,Cisnes,30000,4500,Baja,Q2 – Ventas medio-bajas
+1196,519,5,15000,0.1,67500,2025-02-18,Tecnología,Monitor,San Juan de la Costa,75000,7500,Media,Q4 – Ventas altas
+1143,520,1,10000,0.1,9000,2025-02-19,Tecnología,Notebook,Sierra Gorda,10000,1000,Baja,Q1 – Ventas bajas
+1175,521,1,10000,0.05,9500,2025-03-18,ElectroHogar,Refrigerador,Mejillones,10000,500,Baja,Q1 – Ventas bajas
+1084,522,5,10000,0.05,40000,2025-02-11,Deportes,Pelota Fútbol,Río Hurtado,50000,10000,Media,Q3 – Ventas medio-altas
+1038,523,1,5000,0.05,4750,2025-02-15,Deportes,Raqueta,Tocopilla,5000,250,Baja,Q1 – Ventas bajas
+1099,524,1,5000,0.0,5000,2025-02-24,Salud,Vitaminas,Calera,5000,0,Baja,Q1 – Ventas bajas
+1032,525,1,20000,0.0,20000,2025-01-31,ElectroHogar,Hervidor Eléctrico,Máfil,20000,0,Baja,Q1 – Ventas bajas
+1100,526,4,10000,0.1,36000,2025-01-05,Deportes,Mancuernas,San Pedro,40000,4000,Media,Q2 – Ventas medio-bajas
+1022,527,4,15000,0.1,54000,2025-03-25,ElectroHogar,Refrigerador,Pichilemu,60000,6000,Media,Q3 – Ventas medio-altas
+1009,528,3,10000,0.05,30000,2025-03-21,Tecnología,Audífonos,San Ignacio,30000,0,Media,Q2 – Ventas medio-bajas
+1068,529,2,30000,0.0,60000,2025-01-15,Vestimenta,Chaqueta,Pencahue,60000,0,Media,Q4 – Ventas altas
+1099,530,5,10000,0.15,42500,2025-03-10,Vestimenta,Camisa,Río Hurtado,50000,7500,Media,Q3 – Ventas medio-altas
+1033,531,5,15000,0.0,75000,2025-03-09,Vestimenta,Camisa,Recoleta,75000,0,Media,Q4 – Ventas altas
+1179,532,5,20000,0.1,90000,2025-03-07,Salud,Termómetro,Yerbas Buenas,100000,10000,Alta,Q4 – Ventas altas
+1137,533,3,20000,0.3,42000,2025-03-26,ElectroHogar,Aspiradora,San Pedro,60000,18000,Media,Q3 – Ventas medio-altas
+1146,534,4,10000,0.05,38000,2025-01-02,Salud,Alcohol Gel,San Pedro,40000,2000,Media,Q2 – Ventas medio-bajas
+1185,535,3,20000,0.0,60000,2025-01-28,Tecnología,Audífonos,La Cruz,60000,0,Media,Q4 – Ventas altas
+1095,536,5,15000,0.1,67500,2025-01-09,Salud,Mascarillas,Timaukel,75000,7500,Media,Q4 – Ventas altas
+1000,537,2,15000,0.15,25500,2025-01-17,Deportes,Caminadora,San Nicolás,30000,4500,Baja,Q2 – Ventas medio-bajas
+1068,538,1,10000,0.05,9500,2025-01-23,ElectroHogar,Microondas,Parral,10000,500,Baja,Q1 – Ventas bajas
+1003,539,4,5000,0.2,16000,2025-01-23,Deportes,Bicicleta,Pudahuel,20000,4000,Baja,Q1 – Ventas bajas
+1015,540,4,20000,0.0,80000,2025-03-04,ElectroHogar,Lavadora,Pelluhue,80000,0,Alta,Q4 – Ventas altas
+1023,541,3,15000,0.05,42750,2025-02-01,Tecnología,Notebook,Máfil,45000,2250,Media,Q3 – Ventas medio-altas
+1079,542,4,15000,0.1,54000,2025-02-02,ElectroHogar,Aspiradora,Pirque,60000,6000,Media,Q3 – Ventas medio-altas
+1001,543,5,20000,0.15,85000,2025-02-17,Vestimenta,Chaqueta,Estación Central,100000,15000,Alta,Q4 – Ventas altas
+1127,544,5,20000,0.0,100000,2025-02-12,Salud,Mascarillas,Antuco,100000,0,Alta,Q4 – Ventas altas
+1159,545,3,10000,0.15,25500,2025-03-09,Deportes,Caminadora,Loncoche,30000,4500,Baja,Q2 – Ventas medio-bajas
+1083,546,5,15000,0.05,71250,2025-03-11,Salud,Alcohol Gel,Cholchol,75000,3750,Media,Q4 – Ventas altas
+1151,547,2,10000,0.0,20000,2025-03-01,Vestimenta,Camisa,Mulchén,20000,0,Baja,Q1 – Ventas bajas
+1139,548,3,20000,0.0,60000,2025-03-19,Vestimenta,Camisa,Cabo de Hornos,60000,0,Media,Q4 – Ventas altas
+1177,549,2,15000,0.15,25500,2025-01-04,Deportes,Pelota Fútbol,Lanco,30000,4500,Baja,Q2 – Ventas medio-bajas
+1162,550,1,30000,0.05,30000,2025-02-01,Vestimenta,Camisa,Quilleco,30000,0,Media,Q2 – Ventas medio-bajas
+1123,551,2,5000,0.0,10000,2025-02-14,Deportes,Mancuernas,Primavera,10000,0,Baja,Q1 – Ventas bajas
+1032,552,1,5000,0.0,5000,2025-02-02,ElectroHogar,Hervidor Eléctrico,Puerto Varas,5000,0,Baja,Q1 – Ventas bajas
+1160,553,1,10000,0.15,8500,2025-02-26,ElectroHogar,Lavadora,Purranque,10000,1500,Baja,Q1 – Ventas bajas
+1188,554,2,10000,0.1,18000,2025-02-01,Salud,Termómetro,Teno,20000,2000,Baja,Q1 – Ventas bajas
+1178,555,3,10000,0.1,27000,2025-01-19,Vestimenta,Polera,Punta Arenas,30000,3000,Baja,Q2 – Ventas medio-bajas
+1170,556,5,30000,0.0,112500,2025-01-31,Deportes,Pelota Fútbol,Lago Verde,150000,37500,Alta,Q4 – Ventas altas
+1100,557,5,10000,0.05,47500,2025-01-02,ElectroHogar,Refrigerador,Hualqui,50000,2500,Media,Q3 – Ventas medio-altas
+1011,558,1,10000,0.05,9500,2025-02-17,Deportes,Bicicleta,Quirihue,10000,500,Baja,Q1 – Ventas bajas
+1066,559,1,20000,0.15,17000,2025-01-25,ElectroHogar,Hervidor Eléctrico,Carahue,20000,3000,Baja,Q1 – Ventas bajas
+1064,560,3,15000,0.2,36000,2025-01-26,ElectroHogar,Microondas,Valparaíso,45000,9000,Media,Q2 – Ventas medio-bajas
+1160,561,4,20000,0.0,80000,2025-01-09,Salud,Alcohol Gel,Dalcahue,80000,0,Alta,Q4 – Ventas altas
+1167,562,2,5000,0.1,9000,2025-02-16,ElectroHogar,Microondas,El Tabo,10000,1000,Baja,Q1 – Ventas bajas
+1073,563,1,15000,0.0,15000,2025-03-07,ElectroHogar,Hervidor Eléctrico,Marchihue,15000,0,Baja,Q1 – Ventas bajas
+1042,564,5,5000,0.05,23750,2025-03-18,Salud,Termómetro,San Rafael,25000,1250,Baja,Q2 – Ventas medio-bajas
+1043,565,3,5000,0.0,15000,2025-01-02,Deportes,Mancuernas,Providencia,15000,0,Baja,Q1 – Ventas bajas
+1028,566,2,30000,0.0,60000,2025-03-22,Salud,Alcohol Gel,Porvenir,60000,0,Media,Q4 – Ventas altas
+1140,567,3,10000,0.0,30000,2025-01-10,Salud,Termómetro,Traiguén,30000,0,Media,Q2 – Ventas medio-bajas
+1011,568,2,15000,0.05,28500,2025-01-29,Tecnología,Audífonos,Chillán,30000,1500,Baja,Q2 – Ventas medio-bajas
+1094,569,2,15000,0.0,30000,2025-02-05,Vestimenta,Chaqueta,Tucapel,30000,0,Media,Q2 – Ventas medio-bajas
+1045,570,1,10000,0.1,9000,2025-02-23,Salud,Termómetro,Angol,10000,1000,Baja,Q1 – Ventas bajas
+1129,571,3,20000,0.05,57000,2025-03-13,Deportes,Pelota Fútbol,Petorca,60000,3000,Media,Q3 – Ventas medio-altas
+1034,572,3,5000,0.0,15000,2025-03-17,Vestimenta,Polera,Requínoa,15000,0,Baja,Q1 – Ventas bajas
+1080,573,5,15000,0.1,67500,2025-01-11,ElectroHogar,Aspiradora,Hualqui,75000,7500,Media,Q4 – Ventas altas
+1089,574,5,30000,0.0,112500,2025-02-06,Vestimenta,Jeans,Penco,150000,37500,Alta,Q4 – Ventas altas
+1007,575,1,15000,0.05,14250,2025-02-27,Deportes,Raqueta,Chillán Viejo,15000,750,Baja,Q1 – Ventas bajas
+1092,576,1,30000,0.1,27000,2025-03-05,Deportes,Mancuernas,Pencahue,30000,3000,Baja,Q2 – Ventas medio-bajas
+1153,577,4,5000,0.0,20000,2025-03-18,Tecnología,Tablet,Chimbarongo,20000,0,Baja,Q1 – Ventas bajas
+1089,578,5,15000,0.0,75000,2025-01-09,Deportes,Caminadora,General Lagos,75000,0,Media,Q4 – Ventas altas
+1161,579,2,10000,0.0,20000,2025-02-10,Vestimenta,Jeans,Olivar,20000,0,Baja,Q1 – Ventas bajas
+1114,580,3,20000,0.2,48000,2025-02-06,Salud,Alcohol Gel,Alto Hospicio,60000,12000,Media,Q3 – Ventas medio-altas
+1104,581,1,30000,0.05,28500,2025-03-22,Tecnología,Notebook,Timaukel,30000,1500,Baja,Q2 – Ventas medio-bajas
+1134,582,3,10000,0.1,27000,2025-03-27,Deportes,Bicicleta,San Fernando,30000,3000,Baja,Q2 – Ventas medio-bajas
+1195,583,3,15000,0.05,42750,2025-03-14,Deportes,Pelota Fútbol,Chillán,45000,2250,Media,Q3 – Ventas medio-altas
+1057,584,4,10000,0.0,40000,2025-03-18,Tecnología,Notebook,Lago Verde,40000,0,Media,Q3 – Ventas medio-altas
+1113,585,5,15000,0.05,71250,2025-03-11,Vestimenta,Jeans,Quinta de Tilcoco,75000,3750,Media,Q4 – Ventas altas
+1074,586,1,15000,0.1,13500,2025-03-07,Tecnología,Monitor,Renaico,15000,1500,Baja,Q1 – Ventas bajas
+1156,587,3,30000,0.0,90000,2025-01-18,ElectroHogar,Microondas,Cunco,90000,0,Alta,Q4 – Ventas altas
+1119,588,1,15000,0.0,15000,2025-01-14,Salud,Proteína,Perquenco,15000,0,Baja,Q1 – Ventas bajas
+1163,589,2,10000,0.0,20000,2025-01-16,Tecnología,Tablet,Alto Hospicio,20000,0,Baja,Q1 – Ventas bajas
+1020,590,4,10000,0.05,38000,2025-01-02,Tecnología,Audífonos,Peralillo,40000,2000,Media,Q2 – Ventas medio-bajas
+1163,591,2,10000,0.3,14000,2025-01-23,Vestimenta,Polera,Puente Alto,20000,6000,Baja,Q1 – Ventas bajas
+1137,592,1,10000,0.0,10000,2025-03-26,ElectroHogar,Microondas,San Fernando,10000,0,Baja,Q1 – Ventas bajas
+1100,593,1,10000,0.05,9500,2025-03-23,ElectroHogar,Lavadora,Colbún,10000,500,Baja,Q1 – Ventas bajas
+1151,594,5,20000,0.0,100000,2025-02-26,Vestimenta,Camisa,La Cisterna,100000,0,Alta,Q4 – Ventas altas
+1191,595,3,15000,0.3,31499,2025-02-09,Tecnología,Monitor,Quinta de Tilcoco,45000,13501,Media,Q2 – Ventas medio-bajas
+1176,596,3,15000,0.0,45000,2025-03-17,Tecnología,Notebook,San Pedro,45000,0,Media,Q3 – Ventas medio-altas
+1098,597,2,10000,0.05,19000,2025-01-05,Vestimenta,Chaqueta,San Pedro,20000,1000,Baja,Q1 – Ventas bajas
+1035,598,4,20000,0.1,72000,2025-03-25,Tecnología,Tablet,Pucón,80000,8000,Media,Q4 – Ventas altas
+1095,599,3,20000,0.1,54000,2025-02-21,Vestimenta,Zapatillas,Santiago,60000,6000,Media,Q3 – Ventas medio-altas
+1151,600,5,5000,0.05,23750,2025-03-05,Vestimenta,Jeans,Caldera,25000,1250,Baja,Q2 – Ventas medio-bajas
+1150,601,2,20000,0.0,40000,2025-02-26,Deportes,Pelota Fútbol,Quilaco,40000,0,Media,Q3 – Ventas medio-altas
+1189,602,2,15000,0.05,30000,2025-02-20,ElectroHogar,Hervidor Eléctrico,Coihueco,30000,0,Media,Q2 – Ventas medio-bajas
+1036,603,5,5000,0.0,25000,2025-03-24,Salud,Alcohol Gel,Puyehue,25000,0,Baja,Q2 – Ventas medio-bajas
+1011,604,4,15000,0.0,60000,2025-03-21,Vestimenta,Camisa,Quellón,60000,0,Media,Q4 – Ventas altas
+1112,605,5,15000,0.05,71250,2025-01-08,Deportes,Caminadora,Puerto Montt,75000,3750,Media,Q4 – Ventas altas
+1182,606,4,10000,0.0,40000,2025-01-22,Tecnología,Smartphone,Putre,40000,0,Media,Q3 – Ventas medio-altas
+1012,607,5,30000,0.0,112500,2025-03-19,Salud,Alcohol Gel,Quinta Normal,150000,37500,Alta,Q4 – Ventas altas
+1022,608,5,20000,0.1,90000,2025-03-15,Tecnología,Tablet,Panquehue,100000,10000,Alta,Q4 – Ventas altas
+1098,609,1,15000,0.2,12000,2025-02-03,Vestimenta,Camisa,Doñihue,15000,3000,Baja,Q1 – Ventas bajas
+1104,610,2,15000,0.05,28500,2025-02-25,Vestimenta,Zapatillas,Coyhaique,30000,1500,Baja,Q2 – Ventas medio-bajas
+1029,611,5,15000,0.0,75000,2025-01-29,Tecnología,Tablet,Lonquimay,75000,0,Media,Q4 – Ventas altas
+1016,612,5,15000,0.0,75000,2025-01-22,Vestimenta,Chaqueta,San Pedro de Atacama,75000,0,Media,Q4 – Ventas altas
+1112,613,3,15000,0.2,36000,2025-01-29,Vestimenta,Jeans,Placilla,45000,9000,Media,Q2 – Ventas medio-bajas
+1061,614,2,5000,0.0,10000,2025-01-21,Salud,Alcohol Gel,Puerto Montt,10000,0,Baja,Q1 – Ventas bajas
+1083,615,3,15000,0.0,45000,2025-01-10,Vestimenta,Polera,Corral,45000,0,Media,Q3 – Ventas medio-altas
+1111,616,2,20000,0.05,38000,2025-02-16,Tecnología,Tablet,San Bernardo,40000,2000,Media,Q2 – Ventas medio-bajas
+1085,617,3,15000,0.05,42750,2025-01-24,Deportes,Caminadora,Río Ibáñez,45000,2250,Media,Q3 – Ventas medio-altas
+1140,618,5,5000,0.05,23750,2025-01-03,Vestimenta,Chaqueta,Cunco,25000,1250,Baja,Q2 – Ventas medio-bajas
+1186,619,5,20000,0.0,100000,2025-02-10,ElectroHogar,Hervidor Eléctrico,Rancagua,100000,0,Alta,Q4 – Ventas altas
+1018,620,1,10000,0.0,10000,2025-03-31,Deportes,Caminadora,San Rafael,10000,0,Baja,Q1 – Ventas bajas
+1176,621,3,10000,0.2,24000,2025-02-23,ElectroHogar,Refrigerador,Santa Juana,30000,6000,Baja,Q2 – Ventas medio-bajas
+1099,622,4,10000,0.05,40000,2025-01-08,Salud,Proteína,Cartagena,40000,0,Media,Q3 – Ventas medio-altas
+1139,623,1,10000,0.1,9000,2025-01-11,Deportes,Pelota Fútbol,San Pedro,10000,1000,Baja,Q1 – Ventas bajas
+1188,624,3,20000,0.1,54000,2025-01-14,Deportes,Mancuernas,Los Muermos,60000,6000,Media,Q3 – Ventas medio-altas
+1146,625,3,15000,0.05,42750,2025-03-05,Salud,Mascarillas,Saavedra,45000,2250,Media,Q3 – Ventas medio-altas
+1075,626,1,10000,0.0,10000,2025-03-08,Salud,Proteína,La Serena,10000,0,Baja,Q1 – Ventas bajas
+1008,627,5,20000,0.05,100000,2025-03-12,Salud,Alcohol Gel,Laguna Blanca,100000,0,Alta,Q4 – Ventas altas
+1198,628,3,20000,0.05,57000,2025-01-26,Vestimenta,Camisa,Lanco,60000,3000,Media,Q3 – Ventas medio-altas
+1027,629,5,20000,0.15,85000,2025-03-17,Salud,Vitaminas,Río Negro,100000,15000,Alta,Q4 – Ventas altas
+1127,630,1,10000,0.2,8000,2025-02-25,ElectroHogar,Hervidor Eléctrico,Diego de Almagro,10000,2000,Baja,Q1 – Ventas bajas
+1051,631,5,15000,0.0,75000,2025-01-15,Tecnología,Notebook,Catemu,75000,0,Media,Q4 – Ventas altas
+1082,632,2,30000,0.0,60000,2025-01-25,Deportes,Pelota Fútbol,Gorbea,60000,0,Media,Q4 – Ventas altas
+1110,633,4,20000,0.2,64000,2025-02-16,Tecnología,Tablet,Pudahuel,80000,16000,Media,Q4 – Ventas altas
+1143,634,3,5000,0.1,13500,2025-02-15,Tecnología,Audífonos,Peumo,15000,1500,Baja,Q1 – Ventas bajas
+1116,635,4,5000,0.15,17000,2025-01-18,Tecnología,Notebook,Chanco,20000,3000,Baja,Q1 – Ventas bajas
+1068,636,5,15000,0.0,75000,2025-02-03,Tecnología,Monitor,Diego de Almagro,75000,0,Media,Q4 – Ventas altas
+1098,637,3,30000,0.05,85500,2025-01-14,Deportes,Raqueta,Alhué,90000,4500,Alta,Q4 – Ventas altas
+1139,638,5,15000,0.1,67500,2025-01-29,Deportes,Caminadora,Talca,75000,7500,Media,Q4 – Ventas altas
+1024,639,2,15000,0.1,27000,2025-01-14,Deportes,Raqueta,Juan Fernández,30000,3000,Baja,Q2 – Ventas medio-bajas
+1179,640,1,10000,0.05,9500,2025-02-28,Salud,Alcohol Gel,Los Sauces,10000,500,Baja,Q1 – Ventas bajas
+1122,641,3,15000,0.0,45000,2025-01-01,Vestimenta,Chaqueta,Queilén,45000,0,Media,Q3 – Ventas medio-altas
+1052,642,2,20000,0.05,38000,2025-03-22,ElectroHogar,Hervidor Eléctrico,San Vicente,40000,2000,Media,Q2 – Ventas medio-bajas
+1150,643,2,10000,0.0,20000,2025-03-25,ElectroHogar,Refrigerador,Pica,20000,0,Baja,Q1 – Ventas bajas
+1143,644,3,20000,0.05,57000,2025-01-12,ElectroHogar,Refrigerador,Coinco,60000,3000,Media,Q3 – Ventas medio-altas
+1056,645,5,30000,0.2,112500,2025-02-27,Deportes,Bicicleta,Pucón,150000,37500,Alta,Q4 – Ventas altas
+1038,646,2,10000,0.0,20000,2025-03-15,Salud,Alcohol Gel,Penco,20000,0,Baja,Q1 – Ventas bajas
+1108,647,4,15000,0.15,51000,2025-03-24,Vestimenta,Camisa,Melipeuco,60000,9000,Media,Q3 – Ventas medio-altas
+1180,648,2,10000,0.0,20000,2025-02-13,Deportes,Caminadora,Hijuelas,20000,0,Baja,Q1 – Ventas bajas
+1041,649,5,20000,0.1,90000,2025-03-19,ElectroHogar,Aspiradora,Maullín,100000,10000,Alta,Q4 – Ventas altas
+1185,650,5,15000,0.3,52500,2025-03-24,Deportes,Caminadora,Paine,75000,22500,Media,Q3 – Ventas medio-altas
+1166,651,4,15000,0.0,60000,2025-01-16,ElectroHogar,Microondas,Pelarco,60000,0,Media,Q4 – Ventas altas
+1141,652,2,20000,0.0,40000,2025-01-10,Deportes,Caminadora,Independencia,40000,0,Media,Q3 – Ventas medio-altas
+1121,653,5,10000,0.05,47500,2025-01-02,Deportes,Raqueta,Calle Larga,50000,2500,Media,Q3 – Ventas medio-altas
+1132,654,3,30000,0.0,90000,2025-01-04,Tecnología,Tablet,Calera de Tango,90000,0,Alta,Q4 – Ventas altas
+1162,655,1,15000,0.1,13500,2025-01-24,Tecnología,Monitor,Aysén,15000,1500,Baja,Q1 – Ventas bajas
+1074,656,1,10000,0.2,8000,2025-02-25,ElectroHogar,Refrigerador,Paillaco,10000,2000,Baja,Q1 – Ventas bajas
+1145,657,1,15000,0.05,14250,2025-02-23,Deportes,Pelota Fútbol,Río Bueno,15000,750,Baja,Q1 – Ventas bajas
+1075,658,2,20000,0.0,40000,2025-02-14,ElectroHogar,Hervidor Eléctrico,San Pedro de Atacama,40000,0,Media,Q3 – Ventas medio-altas
+1008,659,4,10000,0.05,38000,2025-03-04,Deportes,Pelota Fútbol,Antuco,40000,2000,Media,Q2 – Ventas medio-bajas
+1073,660,5,20000,0.1,90000,2025-01-03,Salud,Termómetro,Villa Alegre,100000,10000,Alta,Q4 – Ventas altas
+1185,661,3,30000,0.05,90000,2025-03-06,Salud,Vitaminas,Chonchi,90000,0,Alta,Q4 – Ventas altas
+1144,662,3,10000,0.05,28500,2025-02-22,ElectroHogar,Aspiradora,Máfil,30000,1500,Baja,Q2 – Ventas medio-bajas
+1006,663,2,30000,0.05,57000,2025-01-11,Salud,Mascarillas,Las Condes,60000,3000,Media,Q3 – Ventas medio-altas
+1173,664,1,10000,0.05,9500,2025-02-20,Vestimenta,Polera,Independencia,10000,500,Baja,Q1 – Ventas bajas
+1140,665,2,10000,0.0,20000,2025-02-08,Deportes,Pelota Fútbol,Panquehue,20000,0,Baja,Q1 – Ventas bajas
+1167,666,4,10000,0.1,36000,2025-03-18,Salud,Proteína,Cabrero,40000,4000,Media,Q2 – Ventas medio-bajas
+1169,667,4,20000,0.0,80000,2025-03-16,Salud,Vitaminas,Melipilla,80000,0,Alta,Q4 – Ventas altas
+1136,668,5,15000,0.0,75000,2025-02-12,Salud,Alcohol Gel,Purranque,75000,0,Media,Q4 – Ventas altas
+1177,669,5,10000,0.15,42500,2025-03-06,ElectroHogar,Hervidor Eléctrico,Hualañé,50000,7500,Media,Q3 – Ventas medio-altas
+1026,670,4,15000,0.1,54000,2025-02-20,Deportes,Raqueta,Quilicura,60000,6000,Media,Q3 – Ventas medio-altas
+1121,671,4,15000,0.0,60000,2025-02-15,Tecnología,Notebook,San Gregorio,60000,0,Media,Q4 – Ventas altas
+1193,672,4,5000,0.0,20000,2025-03-26,Tecnología,Notebook,Quilpué,20000,0,Baja,Q1 – Ventas bajas
+1004,673,2,20000,0.0,40000,2025-01-20,Tecnología,Monitor,Santo Domingo,40000,0,Media,Q3 – Ventas medio-altas
+1028,674,4,20000,0.0,80000,2025-02-12,Vestimenta,Polera,Curaco de Vélez,80000,0,Alta,Q4 – Ventas altas
+1164,675,3,15000,0.0,45000,2025-01-28,ElectroHogar,Refrigerador,Nacimiento,45000,0,Media,Q3 – Ventas medio-altas
+1165,676,1,30000,0.0,30000,2025-01-12,Tecnología,Monitor,Calera,30000,0,Media,Q2 – Ventas medio-bajas
+1082,677,4,15000,0.05,57000,2025-02-08,Vestimenta,Zapatillas,Antofagasta,60000,3000,Media,Q3 – Ventas medio-altas
+1135,678,1,30000,0.1,27000,2025-01-17,Salud,Termómetro,Parral,30000,3000,Baja,Q2 – Ventas medio-bajas
+1108,679,2,15000,0.05,28500,2025-02-25,Vestimenta,Chaqueta,Fresia,30000,1500,Baja,Q2 – Ventas medio-bajas
+1064,680,1,15000,0.1,13500,2025-02-01,Deportes,Raqueta,Punitaqui,15000,1500,Baja,Q1 – Ventas bajas
+1085,681,2,10000,0.0,20000,2025-03-28,Tecnología,Tablet,Ollagüe,20000,0,Baja,Q1 – Ventas bajas
+1144,682,3,20000,0.2,48000,2025-03-09,Vestimenta,Polera,San Pedro,60000,12000,Media,Q3 – Ventas medio-altas
+1070,683,2,15000,0.15,25500,2025-02-09,ElectroHogar,Microondas,Cochamó,30000,4500,Baja,Q2 – Ventas medio-bajas
+1044,684,2,10000,0.15,17000,2025-01-20,Tecnología,Tablet,Cerrillos,20000,3000,Baja,Q1 – Ventas bajas
+1131,685,5,5000,0.15,21250,2025-02-10,Vestimenta,Polera,Camiña,25000,3750,Baja,Q2 – Ventas medio-bajas
+1035,686,4,15000,0.2,48000,2025-02-06,Vestimenta,Polera,San José de Maipo,60000,12000,Media,Q3 – Ventas medio-altas
+1069,687,4,15000,0.05,57000,2025-03-12,Salud,Vitaminas,Machalí,60000,3000,Media,Q3 – Ventas medio-altas
+1158,688,3,20000,0.05,60000,2025-01-31,ElectroHogar,Microondas,Loncoche,60000,0,Media,Q4 – Ventas altas
+1018,689,3,20000,0.05,57000,2025-02-01,Salud,Alcohol Gel,Cerrillos,60000,3000,Media,Q3 – Ventas medio-altas
+1188,690,4,5000,0.1,18000,2025-01-10,ElectroHogar,Refrigerador,Cabo de Hornos,20000,2000,Baja,Q1 – Ventas bajas
+1107,691,5,20000,0.1,90000,2025-01-11,ElectroHogar,Aspiradora,Curepto,100000,10000,Alta,Q4 – Ventas altas
+1181,692,4,10000,0.05,38000,2025-01-13,Deportes,Caminadora,Santa Juana,40000,2000,Media,Q2 – Ventas medio-bajas
+1166,693,5,20000,0.0,100000,2025-01-04,Vestimenta,Zapatillas,Panquehue,100000,0,Alta,Q4 – Ventas altas
+1090,694,3,20000,0.0,60000,2025-03-18,Vestimenta,Camisa,La Estrella,60000,0,Media,Q4 – Ventas altas
+1089,695,1,15000,0.2,12000,2025-02-19,Vestimenta,Jeans,Chillán Viejo,15000,3000,Baja,Q1 – Ventas bajas
+1018,696,3,20000,0.05,57000,2025-01-10,Vestimenta,Jeans,Coyhaique,60000,3000,Media,Q3 – Ventas medio-altas
+1038,697,3,10000,0.05,28500,2025-02-07,Deportes,Caminadora,El Tabo,30000,1500,Baja,Q2 – Ventas medio-bajas
+1125,698,2,15000,0.0,30000,2025-01-08,Salud,Proteína,Arauco,30000,0,Media,Q2 – Ventas medio-bajas
+1194,699,2,20000,0.0,40000,2025-01-07,ElectroHogar,Microondas,San Clemente,40000,0,Media,Q3 – Ventas medio-altas
+1172,700,2,15000,0.15,25500,2025-02-14,Vestimenta,Chaqueta,Cerro Navia,30000,4500,Baja,Q2 – Ventas medio-bajas
+1140,701,2,10000,0.1,18000,2025-03-05,Deportes,Bicicleta,Antártica,20000,2000,Baja,Q1 – Ventas bajas
+1125,702,5,15000,0.1,67500,2025-03-10,ElectroHogar,Refrigerador,San Rosendo,75000,7500,Media,Q4 – Ventas altas
+1057,703,4,20000,0.05,76000,2025-01-12,Salud,Alcohol Gel,Purén,80000,4000,Media,Q4 – Ventas altas
+1147,704,1,10000,0.05,9500,2025-01-21,Deportes,Mancuernas,Cochrane,10000,500,Baja,Q1 – Ventas bajas
+1199,705,3,10000,0.0,30000,2025-03-19,ElectroHogar,Aspiradora,San Fernando,30000,0,Media,Q2 – Ventas medio-bajas
+1060,706,5,20000,0.1,90000,2025-01-26,Salud,Vitaminas,Copiapó,100000,10000,Alta,Q4 – Ventas altas
+1126,707,1,20000,0.05,19000,2025-03-11,Deportes,Pelota Fútbol,Hijuelas,20000,1000,Baja,Q1 – Ventas bajas
+1104,708,5,10000,0.05,47500,2025-03-07,Deportes,Mancuernas,Treguaco,50000,2500,Media,Q3 – Ventas medio-altas
+1166,709,5,10000,0.05,47500,2025-03-13,Tecnología,Notebook,Alto del Carmen,50000,2500,Media,Q3 – Ventas medio-altas
+1000,710,3,10000,0.2,24000,2025-01-14,Tecnología,Monitor,Pedro Aguirre Cerda,30000,6000,Baja,Q2 – Ventas medio-bajas
+1130,711,4,10000,0.0,40000,2025-01-27,Tecnología,Monitor,Antártica,40000,0,Media,Q3 – Ventas medio-altas
+1091,712,2,15000,0.15,25500,2025-02-01,Deportes,Bicicleta,Cobquecura,30000,4500,Baja,Q2 – Ventas medio-bajas
+1189,713,4,20000,0.0,80000,2025-03-04,Deportes,Pelota Fútbol,Laguna Blanca,80000,0,Alta,Q4 – Ventas altas
+1190,714,3,15000,0.05,42750,2025-01-15,Vestimenta,Camisa,Colina,45000,2250,Media,Q3 – Ventas medio-altas
+1112,715,3,15000,0.0,45000,2025-03-05,Tecnología,Notebook,San Joaquín,45000,0,Media,Q3 – Ventas medio-altas
+1152,716,3,10000,0.0,30000,2025-01-07,Deportes,Raqueta,San Nicolás,30000,0,Media,Q2 – Ventas medio-bajas
+1055,717,1,20000,0.05,19000,2025-03-10,Tecnología,Tablet,Ercilla,20000,1000,Baja,Q1 – Ventas bajas
+1160,718,4,15000,0.0,60000,2025-01-15,Deportes,Mancuernas,Aysén,60000,0,Media,Q4 – Ventas altas
+1165,719,4,30000,0.05,112500,2025-02-12,Deportes,Mancuernas,Chillán,120000,7500,Alta,Q4 – Ventas altas
+1116,720,5,15000,0.2,60000,2025-01-08,Deportes,Mancuernas,La Serena,75000,15000,Media,Q4 – Ventas altas
+1133,721,5,10000,0.0,50000,2025-01-03,Vestimenta,Polera,Valparaíso,50000,0,Media,Q3 – Ventas medio-altas
+1057,722,5,15000,0.1,67500,2025-01-26,Deportes,Raqueta,Cochrane,75000,7500,Media,Q4 – Ventas altas
+1043,723,3,10000,0.05,28500,2025-01-29,Vestimenta,Jeans,Paiguano,30000,1500,Baja,Q2 – Ventas medio-bajas
+1172,724,4,15000,0.1,54000,2025-02-03,ElectroHogar,Microondas,Parral,60000,6000,Media,Q3 – Ventas medio-altas
+1159,725,3,5000,0.0,15000,2025-01-04,Tecnología,Audífonos,Renca,15000,0,Baja,Q1 – Ventas bajas
+1172,726,1,10000,0.0,10000,2025-03-12,Salud,Proteína,Angol,10000,0,Baja,Q1 – Ventas bajas
+1060,727,5,20000,0.0,100000,2025-02-10,Vestimenta,Camisa,Caldera,100000,0,Alta,Q4 – Ventas altas
+1046,728,3,10000,0.0,30000,2025-03-12,Vestimenta,Zapatillas,San Pedro,30000,0,Media,Q2 – Ventas medio-bajas
+1148,729,3,20000,0.0,60000,2025-01-24,Vestimenta,Jeans,San Bernardo,60000,0,Media,Q4 – Ventas altas
+1079,730,1,10000,0.1,9000,2025-03-01,Tecnología,Tablet,Victoria,10000,1000,Baja,Q1 – Ventas bajas
+1117,731,2,15000,0.15,25500,2025-03-21,Deportes,Pelota Fútbol,Los Vilos,30000,4500,Baja,Q2 – Ventas medio-bajas
+1163,732,4,15000,0.15,51000,2025-02-10,Salud,Mascarillas,El Quisco,60000,9000,Media,Q3 – Ventas medio-altas
+1146,733,2,15000,0.1,27000,2025-01-13,Deportes,Pelota Fútbol,Talca,30000,3000,Baja,Q2 – Ventas medio-bajas
+1019,734,5,10000,0.0,50000,2025-03-14,Deportes,Bicicleta,Máfil,50000,0,Media,Q3 – Ventas medio-altas
+1184,735,3,10000,0.0,30000,2025-01-27,Deportes,Pelota Fútbol,Curacaví,30000,0,Media,Q2 – Ventas medio-bajas
+1145,736,1,5000,0.0,5000,2025-01-02,Tecnología,Smartphone,Cobquecura,5000,0,Baja,Q1 – Ventas bajas
+1046,737,1,10000,0.0,10000,2025-02-24,Salud,Vitaminas,Colchane,10000,0,Baja,Q1 – Ventas bajas
+1048,738,4,15000,0.05,57000,2025-01-18,Vestimenta,Camisa,Timaukel,60000,3000,Media,Q3 – Ventas medio-altas
+1013,739,2,30000,0.05,57000,2025-02-12,Deportes,Raqueta,Quintero,60000,3000,Media,Q3 – Ventas medio-altas
+1142,740,4,20000,0.0,80000,2025-01-03,Salud,Alcohol Gel,Talagante,80000,0,Alta,Q4 – Ventas altas
+1158,741,3,20000,0.05,60000,2025-03-09,ElectroHogar,Microondas,Iquique,60000,0,Media,Q4 – Ventas altas
+1000,742,4,20000,0.15,68000,2025-02-18,Tecnología,Smartphone,Cauquenes,80000,12000,Media,Q4 – Ventas altas
+1116,743,1,15000,0.1,13500,2025-01-07,ElectroHogar,Hervidor Eléctrico,Llaillay,15000,1500,Baja,Q1 – Ventas bajas
+1053,744,1,10000,0.0,10000,2025-01-24,Salud,Alcohol Gel,Treguaco,10000,0,Baja,Q1 – Ventas bajas
+1117,745,5,30000,0.2,112500,2025-01-17,Tecnología,Tablet,Chile Chico,150000,37500,Alta,Q4 – Ventas altas
+1002,746,5,15000,0.2,60000,2025-02-18,Deportes,Mancuernas,Pirque,75000,15000,Media,Q4 – Ventas altas
+1143,747,3,15000,0.0,45000,2025-01-01,Salud,Vitaminas,La Florida,45000,0,Media,Q3 – Ventas medio-altas
+1184,748,2,10000,0.0,20000,2025-03-14,Deportes,Caminadora,Torres del Paine,20000,0,Baja,Q1 – Ventas bajas
+1011,749,4,15000,0.05,57000,2025-03-27,ElectroHogar,Microondas,Putaendo,60000,3000,Media,Q3 – Ventas medio-altas
+1073,750,3,15000,0.2,36000,2025-03-13,ElectroHogar,Aspiradora,Independencia,45000,9000,Media,Q2 – Ventas medio-bajas
+1015,751,5,20000,0.15,85000,2025-02-24,Salud,Alcohol Gel,Vichuquén,100000,15000,Alta,Q4 – Ventas altas
+1199,752,4,15000,0.0,60000,2025-03-04,Deportes,Caminadora,San Fernando,60000,0,Media,Q4 – Ventas altas
+1101,753,5,10000,0.0,50000,2025-01-29,Vestimenta,Camisa,Pichidegua,50000,0,Media,Q3 – Ventas medio-altas
+1151,754,4,30000,0.05,112500,2025-03-31,Deportes,Raqueta,Sagrada Familia,120000,7500,Alta,Q4 – Ventas altas
+1155,755,2,10000,0.05,19000,2025-03-07,Vestimenta,Camisa,Algarrobo,20000,1000,Baja,Q1 – Ventas bajas
+1116,756,3,15000,0.0,45000,2025-01-17,Salud,Mascarillas,Bulnes,45000,0,Media,Q3 – Ventas medio-altas
+1007,757,4,5000,0.15,17000,2025-01-10,ElectroHogar,Aspiradora,Quirihue,20000,3000,Baja,Q1 – Ventas bajas
+1121,758,1,20000,0.1,18000,2025-03-15,ElectroHogar,Hervidor Eléctrico,San Ignacio,20000,2000,Baja,Q1 – Ventas bajas
+1091,759,1,30000,0.15,25500,2025-03-22,Vestimenta,Jeans,Padre Hurtado,30000,4500,Baja,Q2 – Ventas medio-bajas
+1163,760,4,10000,0.15,34000,2025-02-25,Tecnología,Notebook,Laja,40000,6000,Media,Q2 – Ventas medio-bajas
+1089,761,4,20000,0.1,72000,2025-01-19,Salud,Termómetro,El Monte,80000,8000,Media,Q4 – Ventas altas
+1135,762,4,10000,0.05,38000,2025-01-30,ElectroHogar,Hervidor Eléctrico,Pichidegua,40000,2000,Media,Q2 – Ventas medio-bajas
+1185,763,1,30000,0.05,28500,2025-02-11,ElectroHogar,Hervidor Eléctrico,Cañete,30000,1500,Baja,Q2 – Ventas medio-bajas
+1059,764,1,20000,0.0,20000,2025-02-28,Tecnología,Tablet,Timaukel,20000,0,Baja,Q1 – Ventas bajas
+1177,765,4,20000,0.1,72000,2025-02-20,ElectroHogar,Hervidor Eléctrico,Vitacura,80000,8000,Media,Q4 – Ventas altas
+1027,766,5,5000,0.0,25000,2025-01-12,Vestimenta,Polera,Antuco,25000,0,Baja,Q2 – Ventas medio-bajas
+1100,767,5,30000,0.1,112500,2025-02-11,ElectroHogar,Aspiradora,Linares,150000,37500,Alta,Q4 – Ventas altas
+1040,768,2,20000,0.0,40000,2025-01-20,Tecnología,Tablet,Hualañé,40000,0,Media,Q3 – Ventas medio-altas
+1191,769,3,10000,0.0,30000,2025-01-17,Tecnología,Monitor,Quilleco,30000,0,Media,Q2 – Ventas medio-bajas
+1154,770,5,20000,0.0,100000,2025-01-13,Deportes,Raqueta,Quinta Normal,100000,0,Alta,Q4 – Ventas altas
+1190,771,1,10000,0.0,10000,2025-01-06,Deportes,Raqueta,Cisnes,10000,0,Baja,Q1 – Ventas bajas
+1144,772,5,20000,0.1,90000,2025-03-27,Tecnología,Notebook,Villa Alegre,100000,10000,Alta,Q4 – Ventas altas
+1160,773,2,10000,0.1,18000,2025-01-28,Vestimenta,Zapatillas,Calama,20000,2000,Baja,Q1 – Ventas bajas
+1156,774,2,20000,0.05,38000,2025-01-30,Tecnología,Tablet,La Pintana,40000,2000,Media,Q2 – Ventas medio-bajas
+1140,775,3,15000,0.0,45000,2025-03-19,Vestimenta,Zapatillas,Puerto Octay,45000,0,Media,Q3 – Ventas medio-altas
+1045,776,5,5000,0.0,25000,2025-01-12,Deportes,Raqueta,Chépica,25000,0,Baja,Q2 – Ventas medio-bajas
+1034,777,1,10000,0.0,10000,2025-01-12,Deportes,Mancuernas,Graneros,10000,0,Baja,Q1 – Ventas bajas
+1133,778,1,5000,0.0,5000,2025-01-12,ElectroHogar,Hervidor Eléctrico,Curicó,5000,0,Baja,Q1 – Ventas bajas
+1081,779,4,15000,0.15,51000,2025-01-03,Salud,Alcohol Gel,Padre Hurtado,60000,9000,Media,Q3 – Ventas medio-altas
+1114,780,1,10000,0.0,10000,2025-01-24,Salud,Mascarillas,General Lagos,10000,0,Baja,Q1 – Ventas bajas
+1196,781,3,15000,0.0,45000,2025-01-10,Salud,Proteína,Lampa,45000,0,Media,Q3 – Ventas medio-altas
+1046,782,3,10000,0.0,30000,2025-02-15,Vestimenta,Chaqueta,Lo Espejo,30000,0,Media,Q2 – Ventas medio-bajas
+1152,783,1,10000,0.0,10000,2025-01-03,Tecnología,Monitor,Pichidegua,10000,0,Baja,Q1 – Ventas bajas
+1193,784,1,20000,0.05,19000,2025-03-02,Tecnología,Tablet,Melipeuco,20000,1000,Baja,Q1 – Ventas bajas
+1009,785,4,5000,0.05,19000,2025-02-14,Vestimenta,Zapatillas,Lonquimay,20000,1000,Baja,Q1 – Ventas bajas
+1055,786,1,30000,0.0,30000,2025-03-19,Salud,Mascarillas,San Ramón,30000,0,Media,Q2 – Ventas medio-bajas
+1029,787,4,20000,0.0,80000,2025-01-31,Deportes,Raqueta,Concón,80000,0,Alta,Q4 – Ventas altas
+1108,788,4,15000,0.0,60000,2025-02-04,Deportes,Caminadora,Cañete,60000,0,Media,Q4 – Ventas altas
+1004,789,1,15000,0.0,15000,2025-03-24,ElectroHogar,Refrigerador,San Fernando,15000,0,Baja,Q1 – Ventas bajas
+1118,790,2,20000,0.0,40000,2025-02-03,Vestimenta,Polera,Alto Biobío,40000,0,Media,Q3 – Ventas medio-altas
+1032,791,2,10000,0.2,16000,2025-02-10,Tecnología,Monitor,San Fernando,20000,4000,Baja,Q1 – Ventas bajas
+1117,792,4,5000,0.05,19000,2025-03-07,Deportes,Bicicleta,Punta Arenas,20000,1000,Baja,Q1 – Ventas bajas
+1064,793,1,10000,0.05,9500,2025-01-06,ElectroHogar,Microondas,Castro,10000,500,Baja,Q1 – Ventas bajas
+1145,794,2,20000,0.05,38000,2025-02-02,ElectroHogar,Lavadora,Chimbarongo,40000,2000,Media,Q2 – Ventas medio-bajas
+1176,795,1,5000,0.05,4750,2025-01-20,Salud,Alcohol Gel,Tocopilla,5000,250,Baja,Q1 – Ventas bajas
+1010,796,1,15000,0.05,14250,2025-01-01,Deportes,Caminadora,Estación Central,15000,750,Baja,Q1 – Ventas bajas
+1084,797,1,30000,0.1,27000,2025-03-31,Tecnología,Notebook,Lo Espejo,30000,3000,Baja,Q2 – Ventas medio-bajas
+1025,798,5,20000,0.1,90000,2025-02-05,Salud,Termómetro,Hualqui,100000,10000,Alta,Q4 – Ventas altas
+1062,799,1,15000,0.0,15000,2025-01-31,ElectroHogar,Lavadora,Calera de Tango,15000,0,Baja,Q1 – Ventas bajas
+1085,800,5,5000,0.05,23750,2025-02-07,ElectroHogar,Lavadora,San Rosendo,25000,1250,Baja,Q2 – Ventas medio-bajas
+1058,801,4,20000,0.05,76000,2025-02-21,Deportes,Pelota Fútbol,Antofagasta,80000,4000,Media,Q4 – Ventas altas
+1026,802,2,15000,0.15,25500,2025-01-03,Vestimenta,Polera,San Rosendo,30000,4500,Baja,Q2 – Ventas medio-bajas
+1176,803,2,10000,0.05,19000,2025-03-22,Salud,Mascarillas,San Gregorio,20000,1000,Baja,Q1 – Ventas bajas
+1160,804,2,5000,0.05,9500,2025-02-06,Deportes,Raqueta,Contulmo,10000,500,Baja,Q1 – Ventas bajas
+1097,805,2,30000,0.0,60000,2025-02-06,Vestimenta,Polera,Lo Barnechea,60000,0,Media,Q4 – Ventas altas
+1104,806,2,15000,0.05,28500,2025-03-29,Vestimenta,Camisa,Villa Alegre,30000,1500,Baja,Q2 – Ventas medio-bajas
+1098,807,2,20000,0.0,40000,2025-02-09,Tecnología,Smartphone,Quinta Normal,40000,0,Media,Q3 – Ventas medio-altas
+1128,808,2,20000,0.0,40000,2025-03-14,Deportes,Mancuernas,Contulmo,40000,0,Media,Q3 – Ventas medio-altas
+1148,809,4,15000,0.0,60000,2025-03-20,ElectroHogar,Lavadora,La Serena,60000,0,Media,Q4 – Ventas altas
+1054,810,1,15000,0.1,13500,2025-02-19,Vestimenta,Polera,Codegua,15000,1500,Baja,Q1 – Ventas bajas
+1005,811,3,15000,0.0,45000,2025-03-13,Salud,Alcohol Gel,Yungay,45000,0,Media,Q3 – Ventas medio-altas
+1196,812,5,10000,0.05,50000,2025-02-10,Deportes,Raqueta,Cabo de Hornos,50000,0,Media,Q3 – Ventas medio-altas
+1094,813,3,15000,0.15,38250,2025-01-04,ElectroHogar,Lavadora,Laguna Blanca,45000,6750,Media,Q3 – Ventas medio-altas
+1132,814,3,20000,0.0,60000,2025-01-18,ElectroHogar,Lavadora,Quinta de Tilcoco,60000,0,Media,Q4 – Ventas altas
+1101,815,1,15000,0.05,14250,2025-01-17,ElectroHogar,Aspiradora,Queilén,15000,750,Baja,Q1 – Ventas bajas
+1002,816,1,20000,0.05,19000,2025-02-10,ElectroHogar,Lavadora,Independencia,20000,1000,Baja,Q1 – Ventas bajas
+1180,817,1,15000,0.0,15000,2025-02-05,Vestimenta,Polera,Estación Central,15000,0,Baja,Q1 – Ventas bajas
+1022,818,2,15000,0.1,27000,2025-01-31,Salud,Mascarillas,Lonquimay,30000,3000,Baja,Q2 – Ventas medio-bajas
+1052,819,4,15000,0.0,60000,2025-02-16,Tecnología,Audífonos,Melipilla,60000,0,Media,Q4 – Ventas altas
+1164,820,2,15000,0.05,28500,2025-03-21,Deportes,Raqueta,Monte Patria,30000,1500,Baja,Q2 – Ventas medio-bajas
+1082,821,4,20000,0.05,76000,2025-02-03,Tecnología,Monitor,La Reina,80000,4000,Media,Q4 – Ventas altas
+1144,822,4,10000,0.05,38000,2025-01-15,ElectroHogar,Aspiradora,Purranque,40000,2000,Media,Q2 – Ventas medio-bajas
+1084,823,3,15000,0.1,40500,2025-03-27,Salud,Mascarillas,Loncoche,45000,4500,Media,Q3 – Ventas medio-altas
+1077,824,3,10000,0.0,30000,2025-02-19,Tecnología,Tablet,Lanco,30000,0,Media,Q2 – Ventas medio-bajas
+1109,825,4,10000,0.0,40000,2025-02-05,Deportes,Pelota Fútbol,Caldera,40000,0,Media,Q3 – Ventas medio-altas
+1000,826,4,15000,0.1,54000,2025-03-30,Salud,Mascarillas,Tirúa,60000,6000,Media,Q3 – Ventas medio-altas
+1050,827,2,15000,0.05,28500,2025-02-02,Vestimenta,Chaqueta,Panguipulli,30000,1500,Baja,Q2 – Ventas medio-bajas
+1172,828,2,30000,0.15,51000,2025-03-17,Vestimenta,Zapatillas,San Gregorio,60000,9000,Media,Q3 – Ventas medio-altas
+1003,829,3,15000,0.15,38250,2025-01-25,ElectroHogar,Microondas,Combarbalá,45000,6750,Media,Q3 – Ventas medio-altas
+1189,830,1,20000,0.15,17000,2025-03-20,Tecnología,Notebook,María Pinto,20000,3000,Baja,Q1 – Ventas bajas
+1192,831,4,15000,0.05,57000,2025-01-27,Salud,Alcohol Gel,San Fabián,60000,3000,Media,Q3 – Ventas medio-altas
+1112,832,2,15000,0.0,30000,2025-01-08,Vestimenta,Chaqueta,Ránquil,30000,0,Media,Q2 – Ventas medio-bajas
+1031,833,3,5000,0.1,13500,2025-03-19,ElectroHogar,Lavadora,Las Cabras,15000,1500,Baja,Q1 – Ventas bajas
+1033,834,2,10000,0.05,19000,2025-03-05,ElectroHogar,Lavadora,Vitacura,20000,1000,Baja,Q1 – Ventas bajas
+1091,835,4,10000,0.0,40000,2025-02-06,ElectroHogar,Refrigerador,Antofagasta,40000,0,Media,Q3 – Ventas medio-altas
+1094,836,4,15000,0.15,51000,2025-02-08,ElectroHogar,Microondas,San Felipe,60000,9000,Media,Q3 – Ventas medio-altas
+1071,837,5,5000,0.15,21250,2025-01-03,Vestimenta,Zapatillas,Panquehue,25000,3750,Baja,Q2 – Ventas medio-bajas
+1038,838,1,10000,0.05,9500,2025-01-22,Salud,Vitaminas,Carahue,10000,500,Baja,Q1 – Ventas bajas
+1153,839,5,10000,0.0,50000,2025-03-24,ElectroHogar,Refrigerador,Huara,50000,0,Media,Q3 – Ventas medio-altas
+1161,840,3,30000,0.0,90000,2025-03-15,Vestimenta,Camisa,Los Sauces,90000,0,Alta,Q4 – Ventas altas
+1181,841,2,10000,0.15,17000,2025-02-18,Deportes,Pelota Fútbol,Talcahuano,20000,3000,Baja,Q1 – Ventas bajas
+1117,842,3,15000,0.2,36000,2025-03-23,Deportes,Bicicleta,O'Higgins,45000,9000,Media,Q2 – Ventas medio-bajas
+1002,843,4,10000,0.0,40000,2025-01-13,ElectroHogar,Lavadora,San Pedro,40000,0,Media,Q3 – Ventas medio-altas
+1122,844,5,15000,0.0,75000,2025-03-11,Salud,Alcohol Gel,Petorca,75000,0,Media,Q4 – Ventas altas
+1049,845,5,10000,0.15,42500,2025-02-04,Tecnología,Smartphone,Nogales,50000,7500,Media,Q3 – Ventas medio-altas
+1011,846,5,10000,0.0,50000,2025-01-21,Tecnología,Notebook,San Ramón,50000,0,Media,Q3 – Ventas medio-altas
+1192,847,3,15000,0.05,42750,2025-01-16,Salud,Vitaminas,San Clemente,45000,2250,Media,Q3 – Ventas medio-altas
+1053,848,4,5000,0.2,16000,2025-03-31,Salud,Alcohol Gel,San Nicolás,20000,4000,Baja,Q1 – Ventas bajas
+1132,849,2,5000,0.0,10000,2025-01-28,ElectroHogar,Microondas,Quirihue,10000,0,Baja,Q1 – Ventas bajas
+1056,850,2,10000,0.05,19000,2025-01-01,ElectroHogar,Aspiradora,La Ligua,20000,1000,Baja,Q1 – Ventas bajas
+1144,851,3,5000,0.0,15000,2025-03-15,Tecnología,Notebook,Santa María,15000,0,Baja,Q1 – Ventas bajas
+1111,852,5,10000,0.0,50000,2025-01-03,Vestimenta,Chaqueta,Quilleco,50000,0,Media,Q3 – Ventas medio-altas
+1046,853,1,10000,0.15,8500,2025-02-19,Tecnología,Tablet,Antártica,10000,1500,Baja,Q1 – Ventas bajas
+1150,854,3,20000,0.05,57000,2025-02-03,Vestimenta,Jeans,Taltal,60000,3000,Media,Q3 – Ventas medio-altas
+1084,855,3,15000,0.3,31499,2025-01-13,ElectroHogar,Aspiradora,Antofagasta,45000,13501,Media,Q2 – Ventas medio-bajas
+1141,856,4,15000,0.05,57000,2025-01-05,Deportes,Caminadora,La Estrella,60000,3000,Media,Q3 – Ventas medio-altas
+1065,857,2,10000,0.0,20000,2025-01-13,Tecnología,Monitor,Pinto,20000,0,Baja,Q1 – Ventas bajas
+1074,858,3,30000,0.0,90000,2025-01-05,Tecnología,Monitor,Isla de Maipo,90000,0,Alta,Q4 – Ventas altas
+1178,859,3,10000,0.0,30000,2025-02-27,ElectroHogar,Microondas,San Rafael,30000,0,Media,Q2 – Ventas medio-bajas
+1102,860,5,5000,0.05,25000,2025-03-17,ElectroHogar,Refrigerador,Punta Arenas,25000,0,Baja,Q2 – Ventas medio-bajas
+1165,861,5,15000,0.0,75000,2025-02-02,Deportes,Raqueta,Nancagua,75000,0,Media,Q4 – Ventas altas
+1191,862,1,10000,0.0,10000,2025-01-25,ElectroHogar,Refrigerador,Alhué,10000,0,Baja,Q1 – Ventas bajas
+1037,863,4,10000,0.05,38000,2025-03-12,Salud,Termómetro,Chillán,40000,2000,Media,Q2 – Ventas medio-bajas
+1049,864,1,15000,0.1,13500,2025-03-06,Salud,Mascarillas,Teodoro Schmidt,15000,1500,Baja,Q1 – Ventas bajas
+1097,865,5,20000,0.1,90000,2025-02-18,Vestimenta,Jeans,San Fabián,100000,10000,Alta,Q4 – Ventas altas
+1081,866,2,15000,0.1,27000,2025-01-26,Tecnología,Smartphone,Pelluhue,30000,3000,Baja,Q2 – Ventas medio-bajas
+1029,867,5,20000,0.0,100000,2025-02-13,ElectroHogar,Lavadora,Pudahuel,100000,0,Alta,Q4 – Ventas altas
+1078,868,4,30000,0.0,112500,2025-03-05,Salud,Termómetro,Paine,120000,7500,Alta,Q4 – Ventas altas
+1090,869,5,10000,0.1,45000,2025-01-18,Deportes,Bicicleta,Coihueco,50000,5000,Media,Q3 – Ventas medio-altas
+1178,870,4,10000,0.05,38000,2025-02-26,Tecnología,Audífonos,Illapel,40000,2000,Media,Q2 – Ventas medio-bajas
+1190,871,4,10000,0.0,40000,2025-01-21,Tecnología,Notebook,Penco,40000,0,Media,Q3 – Ventas medio-altas
+1051,872,4,15000,0.15,51000,2025-03-03,Vestimenta,Chaqueta,Caldera,60000,9000,Media,Q3 – Ventas medio-altas
+1165,873,4,15000,0.1,54000,2025-02-22,Salud,Mascarillas,Gorbea,60000,6000,Media,Q3 – Ventas medio-altas
+1078,874,4,30000,0.05,112500,2025-02-18,Vestimenta,Camisa,Chanco,120000,7500,Alta,Q4 – Ventas altas
+1029,875,2,20000,0.0,40000,2025-01-18,Deportes,Pelota Fútbol,María Pinto,40000,0,Media,Q3 – Ventas medio-altas
+1105,876,1,15000,0.1,13500,2025-02-27,Vestimenta,Chaqueta,Toltén,15000,1500,Baja,Q1 – Ventas bajas
+1050,877,3,10000,0.05,28500,2025-01-04,Salud,Alcohol Gel,Quinta de Tilcoco,30000,1500,Baja,Q2 – Ventas medio-bajas
+1080,878,1,20000,0.1,18000,2025-03-09,ElectroHogar,Aspiradora,San Nicolás,20000,2000,Baja,Q1 – Ventas bajas
+1132,879,4,30000,0.1,108000,2025-03-09,Salud,Proteína,Cobquecura,120000,12000,Alta,Q4 – Ventas altas
+1028,880,2,20000,0.15,34000,2025-02-27,Deportes,Mancuernas,San Pedro de Atacama,40000,6000,Media,Q2 – Ventas medio-bajas
+1131,881,5,5000,0.05,23750,2025-01-28,Salud,Vitaminas,Conchalí,25000,1250,Baja,Q2 – Ventas medio-bajas
+1137,882,2,15000,0.0,30000,2025-01-20,Tecnología,Smartphone,San Rosendo,30000,0,Media,Q2 – Ventas medio-bajas
+1183,883,4,5000,0.1,18000,2025-03-04,Tecnología,Notebook,San Pedro,20000,2000,Baja,Q1 – Ventas bajas
+1144,884,2,10000,0.05,19000,2025-01-09,Vestimenta,Jeans,Río Claro,20000,1000,Baja,Q1 – Ventas bajas
+1073,885,2,5000,0.1,9000,2025-01-12,Salud,Alcohol Gel,Antuco,10000,1000,Baja,Q1 – Ventas bajas
+1016,886,4,15000,0.0,60000,2025-01-01,Deportes,Bicicleta,Coelemu,60000,0,Media,Q4 – Ventas altas
+1083,887,2,15000,0.0,30000,2025-02-25,Salud,Vitaminas,Navidad,30000,0,Media,Q2 – Ventas medio-bajas
+1068,888,3,10000,0.15,25500,2025-03-26,ElectroHogar,Hervidor Eléctrico,Río Bueno,30000,4500,Baja,Q2 – Ventas medio-bajas
+1033,889,3,10000,0.1,27000,2025-02-22,Tecnología,Monitor,Victoria,30000,3000,Baja,Q2 – Ventas medio-bajas
+1005,890,2,15000,0.2,24000,2025-03-05,Vestimenta,Zapatillas,Gorbea,30000,6000,Baja,Q2 – Ventas medio-bajas
+1052,891,5,10000,0.1,45000,2025-02-05,ElectroHogar,Aspiradora,Yumbel,50000,5000,Media,Q3 – Ventas medio-altas
+1193,892,4,10000,0.05,38000,2025-03-01,Vestimenta,Camisa,San Pedro,40000,2000,Media,Q2 – Ventas medio-bajas
+1125,893,3,15000,0.1,40500,2025-01-25,Deportes,Raqueta,Doñihue,45000,4500,Media,Q3 – Ventas medio-altas
+1042,894,5,20000,0.15,85000,2025-02-22,ElectroHogar,Hervidor Eléctrico,Retiro,100000,15000,Alta,Q4 – Ventas altas
+1114,895,2,5000,0.05,9500,2025-01-03,Vestimenta,Polera,Recoleta,10000,500,Baja,Q1 – Ventas bajas
+1110,896,5,5000,0.05,23750,2025-03-23,Deportes,Raqueta,Alto Biobío,25000,1250,Baja,Q2 – Ventas medio-bajas
+1150,897,1,10000,0.0,10000,2025-03-09,ElectroHogar,Hervidor Eléctrico,Casablanca,10000,0,Baja,Q1 – Ventas bajas
+1182,898,3,30000,0.05,85500,2025-02-28,Salud,Mascarillas,Timaukel,90000,4500,Alta,Q4 – Ventas altas
+1079,899,2,15000,0.1,27000,2025-03-26,ElectroHogar,Refrigerador,Taltal,30000,3000,Baja,Q2 – Ventas medio-bajas
+1094,900,4,15000,0.05,60000,2025-03-04,Salud,Alcohol Gel,Río Hurtado,60000,0,Media,Q4 – Ventas altas
+1117,901,2,10000,0.0,20000,2025-03-24,Salud,Alcohol Gel,Chiguayante,20000,0,Baja,Q1 – Ventas bajas
+1143,902,4,15000,0.05,60000,2025-02-25,Vestimenta,Jeans,Ñuñoa,60000,0,Media,Q4 – Ventas altas
+1007,903,2,5000,0.05,10000,2025-03-23,Vestimenta,Chaqueta,Río Hurtado,10000,0,Baja,Q1 – Ventas bajas
+1131,904,5,15000,0.0,75000,2025-02-18,Deportes,Raqueta,Requínoa,75000,0,Media,Q4 – Ventas altas
+1103,905,5,30000,0.05,112500,2025-02-03,Deportes,Caminadora,Ancud,150000,37500,Alta,Q4 – Ventas altas
+1131,906,5,15000,0.2,60000,2025-03-23,Salud,Termómetro,Lolol,75000,15000,Media,Q4 – Ventas altas
+1183,907,1,20000,0.05,19000,2025-02-27,Salud,Termómetro,San Gregorio,20000,1000,Baja,Q1 – Ventas bajas
+1024,908,4,20000,0.0,80000,2025-01-07,Tecnología,Tablet,Navidad,80000,0,Alta,Q4 – Ventas altas
+1194,909,5,10000,0.0,50000,2025-01-18,Deportes,Bicicleta,Los Muermos,50000,0,Media,Q3 – Ventas medio-altas
+1095,910,1,30000,0.1,27000,2025-02-08,Salud,Termómetro,Gorbea,30000,3000,Baja,Q2 – Ventas medio-bajas
+1194,911,4,5000,0.0,20000,2025-01-02,Deportes,Mancuernas,Curacaví,20000,0,Baja,Q1 – Ventas bajas
+1154,912,2,15000,0.15,25500,2025-01-07,Vestimenta,Zapatillas,Punitaqui,30000,4500,Baja,Q2 – Ventas medio-bajas
+1092,913,1,10000,0.1,9000,2025-03-20,Salud,Mascarillas,Puerto Octay,10000,1000,Baja,Q1 – Ventas bajas
+1159,914,3,5000,0.1,13500,2025-03-24,Deportes,Mancuernas,Primavera,15000,1500,Baja,Q1 – Ventas bajas
+1177,915,1,15000,0.0,15000,2025-01-28,Tecnología,Audífonos,Cisnes,15000,0,Baja,Q1 – Ventas bajas
+1060,916,1,10000,0.1,9000,2025-03-27,ElectroHogar,Refrigerador,Rancagua,10000,1000,Baja,Q1 – Ventas bajas
+1121,917,4,15000,0.0,60000,2025-03-27,Tecnología,Tablet,Nancagua,60000,0,Media,Q4 – Ventas altas
+1050,918,2,15000,0.2,24000,2025-03-10,Deportes,Raqueta,Mulchén,30000,6000,Baja,Q2 – Ventas medio-bajas
+1146,919,3,5000,0.05,14250,2025-03-29,Deportes,Bicicleta,Timaukel,15000,750,Baja,Q1 – Ventas bajas
+1020,920,5,10000,0.0,50000,2025-03-28,Salud,Mascarillas,San Pedro,50000,0,Media,Q3 – Ventas medio-altas
+1004,921,5,15000,0.0,75000,2025-01-20,Deportes,Bicicleta,Perquenco,75000,0,Media,Q4 – Ventas altas
+1091,922,1,10000,0.0,10000,2025-01-27,Salud,Vitaminas,Santiago,10000,0,Baja,Q1 – Ventas bajas
+1169,923,4,20000,0.1,72000,2025-01-10,ElectroHogar,Aspiradora,Rauco,80000,8000,Media,Q4 – Ventas altas
+1060,924,4,15000,0.0,60000,2025-01-18,ElectroHogar,Microondas,Carahue,60000,0,Media,Q4 – Ventas altas
+1021,925,5,20000,0.05,95000,2025-03-15,Salud,Proteína,Antártica,100000,5000,Alta,Q4 – Ventas altas
+1148,926,3,15000,0.0,45000,2025-02-22,Tecnología,Audífonos,Colina,45000,0,Media,Q3 – Ventas medio-altas
+1069,927,2,15000,0.1,27000,2025-03-10,Vestimenta,Jeans,Pichidegua,30000,3000,Baja,Q2 – Ventas medio-bajas
+1000,928,3,15000,0.15,38250,2025-03-08,Deportes,Pelota Fútbol,Chile Chico,45000,6750,Media,Q3 – Ventas medio-altas
+1132,929,2,10000,0.1,18000,2025-03-29,Deportes,Raqueta,San José de Maipo,20000,2000,Baja,Q1 – Ventas bajas
+1011,930,5,10000,0.1,45000,2025-02-15,Deportes,Raqueta,Villarrica,50000,5000,Media,Q3 – Ventas medio-altas
+1089,931,2,20000,0.0,40000,2025-03-20,Vestimenta,Camisa,Las Cabras,40000,0,Media,Q3 – Ventas medio-altas
+1045,932,4,15000,0.0,60000,2025-03-16,ElectroHogar,Refrigerador,Santo Domingo,60000,0,Media,Q4 – Ventas altas
+1033,933,1,20000,0.1,18000,2025-02-18,Vestimenta,Jeans,Puyehue,20000,2000,Baja,Q1 – Ventas bajas
+1176,934,1,20000,0.0,20000,2025-01-06,Vestimenta,Polera,Curicó,20000,0,Baja,Q1 – Ventas bajas
+1077,935,5,20000,0.05,95000,2025-01-05,Deportes,Mancuernas,Perquenco,100000,5000,Alta,Q4 – Ventas altas
+1044,936,4,30000,0.0,112500,2025-01-03,Deportes,Raqueta,Quinta de Tilcoco,120000,7500,Alta,Q4 – Ventas altas
+1154,937,3,15000,0.0,45000,2025-01-02,Vestimenta,Polera,Llaillay,45000,0,Media,Q3 – Ventas medio-altas
+1072,938,4,10000,0.0,40000,2025-03-31,Tecnología,Smartphone,Calle Larga,40000,0,Media,Q3 – Ventas medio-altas
+1025,939,1,15000,0.05,12750,2025-01-09,Salud,Alcohol Gel,Calle Larga,15000,2250,Baja,Q1 – Ventas bajas
+1046,940,1,10000,0.0,10000,2025-01-31,Deportes,Raqueta,Vilcún,10000,0,Baja,Q1 – Ventas bajas
+1120,941,4,15000,0.05,57000,2025-02-03,Salud,Proteína,Calama,60000,3000,Media,Q3 – Ventas medio-altas
+1055,942,4,20000,0.0,80000,2025-02-22,Deportes,Bicicleta,San Pedro,80000,0,Alta,Q4 – Ventas altas
+1093,943,1,15000,0.1,13500,2025-03-29,Vestimenta,Polera,San Pedro,15000,1500,Baja,Q1 – Ventas bajas
+1106,944,3,10000,0.0,30000,2025-03-11,Deportes,Bicicleta,Casablanca,30000,0,Media,Q2 – Ventas medio-bajas
+1062,945,5,10000,0.15,42500,2025-02-11,Salud,Mascarillas,Quilaco,50000,7500,Media,Q3 – Ventas medio-altas
+1047,946,5,15000,0.15,63750,2025-02-01,Tecnología,Audífonos,Cabildo,75000,11250,Media,Q4 – Ventas altas
+1060,947,4,10000,0.0,40000,2025-02-28,ElectroHogar,Refrigerador,Palmilla,40000,0,Media,Q3 – Ventas medio-altas
+1080,948,5,20000,0.05,80000,2025-03-02,Salud,Mascarillas,Curicó,100000,20000,Alta,Q4 – Ventas altas
+1025,949,1,10000,0.3,7000,2025-03-24,ElectroHogar,Aspiradora,San Pedro,10000,3000,Baja,Q1 – Ventas bajas
+1035,950,1,10000,0.15,8500,2025-01-17,Deportes,Bicicleta,Quilleco,10000,1500,Baja,Q1 – Ventas bajas
+1000,951,4,5000,0.15,17000,2025-02-19,Deportes,Pelota Fútbol,Isla de Maipo,20000,3000,Baja,Q1 – Ventas bajas
+1007,952,4,15000,0.0,60000,2025-02-25,Deportes,Caminadora,Colina,60000,0,Media,Q4 – Ventas altas
+1112,953,4,15000,0.05,57000,2025-03-03,Tecnología,Notebook,Camiña,60000,3000,Media,Q3 – Ventas medio-altas
+1098,954,3,10000,0.0,30000,2025-02-20,Salud,Alcohol Gel,Huasco,30000,0,Media,Q2 – Ventas medio-bajas
+1179,955,5,5000,0.0,25000,2025-02-02,Deportes,Mancuernas,Peralillo,25000,0,Baja,Q2 – Ventas medio-bajas
+1046,956,4,15000,0.3,42000,2025-02-08,Tecnología,Audífonos,San Carlos,60000,18000,Media,Q3 – Ventas medio-altas
+1126,957,2,10000,0.0,20000,2025-03-24,Vestimenta,Camisa,San Pedro,20000,0,Baja,Q1 – Ventas bajas
+1055,958,2,15000,0.1,27000,2025-01-22,Deportes,Raqueta,Cabrero,30000,3000,Baja,Q2 – Ventas medio-bajas
+1013,959,1,15000,0.15,12750,2025-01-23,Tecnología,Notebook,San Ignacio,15000,2250,Baja,Q1 – Ventas bajas
+1027,960,5,10000,0.15,42500,2025-01-30,Deportes,Raqueta,Tucapel,50000,7500,Media,Q3 – Ventas medio-altas
+1077,961,4,10000,0.3,28000,2025-02-13,Vestimenta,Camisa,Freire,40000,12000,Baja,Q2 – Ventas medio-bajas
+1129,962,2,30000,0.0,60000,2025-02-19,ElectroHogar,Refrigerador,Perquenco,60000,0,Media,Q4 – Ventas altas
+1108,963,5,15000,0.0,75000,2025-02-03,Tecnología,Monitor,Lolol,75000,0,Media,Q4 – Ventas altas
+1153,964,1,15000,0.05,14250,2025-01-21,ElectroHogar,Refrigerador,O'Higgins,15000,750,Baja,Q1 – Ventas bajas
+1013,965,3,10000,0.0,30000,2025-02-18,ElectroHogar,Refrigerador,San Felipe,30000,0,Media,Q2 – Ventas medio-bajas
+1186,966,5,15000,0.0,75000,2025-01-24,Tecnología,Smartphone,Concepción,75000,0,Media,Q4 – Ventas altas
+1055,967,5,5000,0.0,25000,2025-03-01,Deportes,Bicicleta,San Pedro,25000,0,Baja,Q2 – Ventas medio-bajas
+1114,968,3,15000,0.1,40500,2025-03-14,ElectroHogar,Aspiradora,Río Bueno,45000,4500,Media,Q3 – Ventas medio-altas
+1006,969,5,30000,0.05,112500,2025-03-19,Deportes,Pelota Fútbol,Cochrane,150000,37500,Alta,Q4 – Ventas altas
+1002,970,1,10000,0.0,10000,2025-03-12,Tecnología,Tablet,Litueche,10000,0,Baja,Q1 – Ventas bajas
+1110,971,1,5000,0.1,4500,2025-02-27,Deportes,Mancuernas,Penco,5000,500,Baja,Q1 – Ventas bajas
+1150,972,3,5000,0.0,15000,2025-01-31,Vestimenta,Jeans,San Pedro,15000,0,Baja,Q1 – Ventas bajas
+1106,973,4,10000,0.0,40000,2025-01-09,Deportes,Pelota Fútbol,Parral,40000,0,Media,Q3 – Ventas medio-altas
+1017,974,2,10000,0.05,18000,2025-03-12,Vestimenta,Chaqueta,Cabrero,20000,2000,Baja,Q1 – Ventas bajas
+1037,975,4,5000,0.05,19000,2025-01-06,Vestimenta,Chaqueta,Coltauco,20000,1000,Baja,Q1 – Ventas bajas
+1114,976,5,20000,0.1,90000,2025-02-20,Vestimenta,Zapatillas,Isla de Pascua,100000,10000,Alta,Q4 – Ventas altas
+1014,977,2,15000,0.0,30000,2025-02-11,ElectroHogar,Microondas,Palmilla,30000,0,Media,Q2 – Ventas medio-bajas
+1191,978,3,10000,0.15,25500,2025-03-30,ElectroHogar,Microondas,Peñaflor,30000,4500,Baja,Q2 – Ventas medio-bajas
+1118,979,3,30000,0.05,85500,2025-01-30,Vestimenta,Jeans,Punitaqui,90000,4500,Alta,Q4 – Ventas altas
+1027,980,2,10000,0.05,19000,2025-01-18,Tecnología,Monitor,Padre Las Casas,20000,1000,Baja,Q1 – Ventas bajas
+1038,981,1,30000,0.05,28500,2025-01-25,ElectroHogar,Hervidor Eléctrico,Temuco,30000,1500,Baja,Q2 – Ventas medio-bajas
+1184,982,2,10000,0.15,17000,2025-01-12,ElectroHogar,Aspiradora,Independencia,20000,3000,Baja,Q1 – Ventas bajas
+1016,983,5,20000,0.05,95000,2025-01-26,Deportes,Bicicleta,San Pedro,100000,5000,Alta,Q4 – Ventas altas
+1085,984,1,15000,0.05,14250,2025-03-01,Tecnología,Tablet,Santa Cruz,15000,750,Baja,Q1 – Ventas bajas
+1125,985,3,20000,0.3,42000,2025-03-24,Deportes,Pelota Fútbol,Vallenar,60000,18000,Media,Q3 – Ventas medio-altas
+1043,986,2,30000,0.1,54000,2025-03-19,Deportes,Mancuernas,La Cisterna,60000,6000,Media,Q3 – Ventas medio-altas
+1024,987,4,10000,0.05,38000,2025-01-13,Tecnología,Smartphone,Putaendo,40000,2000,Media,Q2 – Ventas medio-bajas
+1144,988,4,30000,0.1,108000,2025-03-17,Tecnología,Audífonos,Vichuquén,120000,12000,Alta,Q4 – Ventas altas
+1012,989,5,10000,0.0,50000,2025-01-20,Salud,Mascarillas,María Elena,50000,0,Media,Q3 – Ventas medio-altas
+1024,990,4,10000,0.0,40000,2025-01-19,Deportes,Pelota Fútbol,Padre Las Casas,40000,0,Media,Q3 – Ventas medio-altas
+1067,991,2,10000,0.05,19000,2025-01-03,Deportes,Pelota Fútbol,Mariquina,20000,1000,Baja,Q1 – Ventas bajas
+1137,992,2,15000,0.2,24000,2025-01-20,ElectroHogar,Aspiradora,Salamanca,30000,6000,Baja,Q2 – Ventas medio-bajas
+1066,993,4,10000,0.2,32000,2025-03-18,Vestimenta,Zapatillas,Quemchi,40000,8000,Media,Q2 – Ventas medio-bajas
+1108,994,2,15000,0.0,30000,2025-01-26,Vestimenta,Polera,Lautaro,30000,0,Media,Q2 – Ventas medio-bajas
+1145,995,5,15000,0.05,71250,2025-01-06,Tecnología,Smartphone,Quellón,75000,3750,Media,Q4 – Ventas altas
+1110,996,1,20000,0.0,20000,2025-01-01,Salud,Vitaminas,Ñiquén,20000,0,Baja,Q1 – Ventas bajas
+1110,997,5,20000,0.3,70000,2025-02-03,Deportes,Mancuernas,Monte Patria,100000,30000,Media,Q4 – Ventas altas
+1033,998,5,15000,0.3,52500,2025-01-16,Deportes,Caminadora,Pica,75000,22500,Media,Q3 – Ventas medio-altas
+1110,999,2,10000,0.05,19000,2025-01-02,ElectroHogar,Lavadora,Conchalí,20000,1000,Baja,Q1 – Ventas bajas
+1007,1000,1,10000,0.15,8500,2025-03-27,Tecnología,Monitor,Requínoa,10000,1500,Baja,Q1 – Ventas bajas
